@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-11-29T04:47:39.439Z",
+  "generated_at": "2026-11-29T07:30:45.440Z",
   "submissions": [
     {
       "number": 1,
@@ -11239,6 +11239,48 @@
       "edited_after_review": false,
       "review_labels": [],
       "artifact_issue": 452,
+      "artifact_access": {
+        "code": null,
+        "checkpoint": null
+      },
+      "review_request_total": 0,
+      "review_request_count": 0,
+      "review_flag": false
+    },
+    {
+      "number": 453,
+      "author": "bob0612",
+      "student_id": "3036797441",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/453",
+      "project": "mp3",
+      "score": 85.83333333333333,
+      "code_url": null,
+      "checkpoint_url": null,
+      "correct": 206,
+      "n": 240,
+      "model_kind": "report",
+      "score_sha256": "5e35ddc3cbf421643d0efa7f7c4d43f4e1d0207bbf0a4ae7820a8b7aab119789",
+      "predictions_sha256": "9fcbf7e9fd8811cab5019de51aaff9963153dd5be342a8a78d931f001666bf45",
+      "benchmark": {
+        "protocol": "dase7506-sql-repair-v1",
+        "benchmark": "spider-sql-repair-public-evaluation-v3",
+        "manifest_sha256": "bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc",
+        "bank_sha256": "598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c",
+        "references_sha256": "8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506",
+        "scorer_sha256": "87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b",
+        "executor_sha256": "4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471"
+      },
+      "model": {
+        "kind": "report",
+        "has_adapter": true
+      },
+      "artifact_status": "received",
+      "status": "self-reported",
+      "created_at": "2026-11-29T07:30:32Z",
+      "signature": "[\"mp3\",85.83333333333333,null,null,\"3036797441\",{\"algorithm\":\"RSA-OAEP-256+AES-256-GCM\",\"key_id\":\"7506-2026-v1\",\"wrapped_key\":\"zrDG8XB8EY9VjHXf91S628dr5739EllbvDltnmHT6vFTpxh02odjL2hP70CeasLgXP7Ty7c9ZZmb+OYibGL9kxNaMo1VIZunP+cckzaV+Bb2D7TpzTL4lWYwi55g1SEcFTkYEqTj3n5EhtuShr5125TvXKvwoQZK34xScbQZjNN2nhDe1CpW5QSQtm41dkd46VJWuWiw0U7Nh9DkUZzMfguDpcCAO6oxNeWoBp5VcO0HjUyMh6BdgRlyMY0mPijC1yCuwNp7v4XIbvN2Zcj4JfQOOE0PqgffotBtlpnDqrMPXCbkRFNscLIIY67ujDlWl6hFELqOKbcjugPIAONHXN92JmBiwnHS3XKX8bznPJTKT7zS/XuKOHowSIjLO06IXFw93OOL+rAp9PZrlOHh2tp5q0qF5mvVVUu3F2PB/ttxJp84PpTxkM0ItqOAaHuv5JOrPa4fgOTMmUvaU/3VcbWanaQfhx4hRSBYMY4Uy7sDGeGUJNOBHvv0gJN+DtZy\",\"iv\":\"//NIJtnHRr0ZMWEW\",\"ciphertext\":\"mdc2rXQtVjRF8so8YLwoHLrcz8pOEAf/3IaBBQVfqMfG1mu2OT8gyNmHCT/cZqPXCMVbgtApdo3DpPl6w3mT8VeTJDUxra7TSUK5hiXfQBEfBK+hX3IwO6M09Xiq/txLY0GLXt/eiJ330eZpRc5O6OV3lMy4+fecx2JmQYl+uX49t+gt/OmCVNH02hh+mviDwwmCbrt+dnbJWfdeurajm3fmwpuXtI4DMCGsA67xcInnBWERIyGbVGgD+F7nKOD8jxbBEjR9v0qgNZnbguuD5NzEjP7QaendchtdVCBNr288Z7x2rNu/HpGayTAKe2IGNpz8s9xI+kRiAZngFPG76XLx83xOEckGfPKqx9n8uf3GRIgpf7RckPqtpbsgvgHRm8g41pTNeaUTTDt46a0eVt48F16SZc9kV2/Jb3aiiPZhPjMj1d/V5u+/ss7Nsf0depm9DL3Y1DkTdyOv+bbx1wo=\"},{\"correct\":206,\"n\":240,\"score_sha256\":\"5e35ddc3cbf421643d0efa7f7c4d43f4e1d0207bbf0a4ae7820a8b7aab119789\",\"predictions_sha256\":\"9fcbf7e9fd8811cab5019de51aaff9963153dd5be342a8a78d931f001666bf45\",\"benchmark\":{\"protocol\":\"dase7506-sql-repair-v1\",\"benchmark\":\"spider-sql-repair-public-evaluation-v3\",\"manifest_sha256\":\"bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc\",\"bank_sha256\":\"598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c\",\"references_sha256\":\"8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506\",\"scorer_sha256\":\"87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b\",\"executor_sha256\":\"4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471\"},\"model\":{\"kind\":\"report\",\"has_adapter\":true}}]",
+      "edited_after_review": false,
+      "review_labels": [],
+      "artifact_issue": 453,
       "artifact_access": {
         "code": null,
         "checkpoint": null
