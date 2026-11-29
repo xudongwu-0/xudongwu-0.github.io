@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-11-29T11:02:59.656Z",
+  "generated_at": "2026-11-29T11:12:44.595Z",
   "submissions": [
     {
       "number": 1,
@@ -11443,7 +11443,7 @@
         "has_adapter": true
       },
       "artifact_status": "received",
-      "status": "self-reported",
+      "status": "withdrawn",
       "created_at": "2026-11-29T10:14:31Z",
       "signature": "[\"mp3\",83.33333333333333,null,null,\"3036708610\",{\"algorithm\":\"RSA-OAEP-256+AES-256-GCM\",\"key_id\":\"7506-2026-v1\",\"wrapped_key\":\"VblPpcuMrcMFTwrqK2IV//WO2T2I4svaR1BGDvl5BTcraTD9H7o40zkvlQ5VfYy57nRoa1y+xazWzPm0PFIvFPywD3bPcTBwAXY7d8WShtc+/iammClmB9CCSSfqh9UmMQmpcSR5saxKazWRtZAwYTJb2nWYFSVWV/EQp3X5MXdXtvss+actODJzLrgjBqorVAYOl+temnaV37MK/b8ciI48PtFzqhq5zxfcwd6IQHYPVas7b36EbyC/kdngP2obaT908NoQwo3O3XrtyYKg/UW4UQiMlJPCnRhHVvVt4dI5ZkkK8C2SoyYt0P08Q9MXRpMId9QAylEVCPaKceD6b3KhP0lh3M4uHpgnbMjyWJW4KlFZFHR/hIUlS6xwYTB6SoqcbdiSW0X87nH8vCXKFDqb9Eys8bmrkPgFs4a/j4b9nKMUnPSExwDPkP9hmL3DtF9kUpu8g+SsA+3zD947/+Dik86UvMPgYJKfnmdQBo84e4W9YP2SbDXAAm9X7RRX\",\"iv\":\"aLJ4afPGz66XOLHr\",\"ciphertext\":\"NS2I6IYw8r/68aG5WDYsWLbP5XOsWYu8Atw6Xh7Xc4OVF2s1yvt5Cug2nUCmpxkUnseOpan0wqWLEYRYi4NUrbVHX57EOH5reI/hH5A3k0f4TuDp4QYrJDK41DNvrJn3iX5qWBQTKXtCSqsfAOWaJu3TfELPwdwz/i2NsCUSmZl2V5a44u88VXbt8zsWilK3FCOAT4wFrI6LRf53KCjdIcAbRbJ1hAkYBVon6U8z0Zj+LiWJw5g4q15duDQz0TGgTi+WZsB1OOLtcXk6tpJLbFPMtIXXzvfv9B0Hd4YYTydiMFSEA+viDuc+qbrd1wrkZT4hpHETTh9Tv3ya2m569/irW1nZLzcKwfUxl9nCckQyWbuKAu4xyIOxcAkZOScizTQ2kPaPiyNWW34a4Kswn850a6Pg2jox1r+TSKUkn0JU4idmuWyD9zz4bCogmL1w9PRGRqmfICUVb9bZ61RoawxLnoH3WD6hqEt1I21vtVGqPYuvDiF7O/J3cCcbsK3H+QPPI2rvLw==\"},{\"correct\":200,\"n\":240,\"score_sha256\":\"13846f827db328f1ab353247ad95244d587682acd4d673eb69a23f426aae65c3\",\"predictions_sha256\":\"9b59e4e103c43fde94d482978e54a15f57471b46d9203d8492fba96d6cfc0a67\",\"benchmark\":{\"protocol\":\"dase7506-sql-repair-v1\",\"benchmark\":\"spider-sql-repair-public-evaluation-v3\",\"manifest_sha256\":\"bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc\",\"bank_sha256\":\"598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c\",\"references_sha256\":\"8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506\",\"scorer_sha256\":\"87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b\",\"executor_sha256\":\"4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471\"},\"model\":{\"kind\":\"report\",\"has_adapter\":true}}]",
       "edited_after_review": false,
