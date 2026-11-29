@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-11-29T14:27:43.470Z",
+  "generated_at": "2026-11-29T15:21:15.821Z",
   "submissions": [
     {
       "number": 1,
@@ -11827,6 +11827,48 @@
       "edited_after_review": false,
       "review_labels": [],
       "artifact_issue": 467,
+      "artifact_access": {
+        "code": null,
+        "checkpoint": null
+      },
+      "review_request_total": 0,
+      "review_request_count": 0,
+      "review_flag": false
+    },
+    {
+      "number": 468,
+      "author": "cheneryang0616-bot",
+      "student_id": "3036837382",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/468",
+      "project": "mp3",
+      "score": 75.83333333333333,
+      "code_url": null,
+      "checkpoint_url": null,
+      "correct": 182,
+      "n": 240,
+      "model_kind": "report",
+      "score_sha256": "a91a1916756b3deea64ada5ed6c2271f820435fd2c6437d2364c91eec57b4623",
+      "predictions_sha256": "80b5401d621b8e3b1d33466b81e3fdbc6c40227ff9f1c4ff4968237bb9fb66bb",
+      "benchmark": {
+        "protocol": "dase7506-sql-repair-v1",
+        "benchmark": "spider-sql-repair-public-evaluation-v3",
+        "manifest_sha256": "bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc",
+        "bank_sha256": "598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c",
+        "references_sha256": "8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506",
+        "scorer_sha256": "87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b",
+        "executor_sha256": "4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471"
+      },
+      "model": {
+        "kind": "report",
+        "has_adapter": true
+      },
+      "artifact_status": "received",
+      "status": "self-reported",
+      "created_at": "2026-11-29T15:21:01Z",
+      "signature": "[\"mp3\",75.83333333333333,null,null,\"3036837382\",{\"algorithm\":\"RSA-OAEP-256+AES-256-GCM\",\"key_id\":\"7506-2026-v1\",\"wrapped_key\":\"tI8L6zSI3z1GIFG8e6JIbn793IdPTaDHZZnQBTbiooT9XfEUXT4+3fPXh8kBwDPl2pH4kMxM9qmB3TOJZEO71TF2qZK32GlNt7XNoF66t/62k3kT9dzDYGfZubPgDATNhj1kac7WVxMJsx9Pm+cYahXAkIOyDFCbljDhi5j2zgTqPtbXj3MK33GLmsHylPj71AYGvaNZWDzykDt13y1zA0zOHWHwlPdjaN/zyUYV5EdHJmT5b+K+T3UPAjRxhT+jGRW5y2sjZTFLGT+B9sld3c3EzQxEDOaDFb3d+Pdm1Xwt+n13S4VNa/k3yKcpWN0/wgTyfkySixihxonKP3kR7o97PpvZtbOEE8jihPT/Jtug5H7sfcVcJT7P9APK02Vb+bipTeqAIBFjVzUQJj6Rgrb+XBYWEAxBPLTe55syRGlqQQR7oFOkzY8hWAH9ITAcH2L0b78qiYPrC1IQSKx+yvaRjJ3vu0irv3KkQxmIsMQTKhG6LIEyCKptpGy+aex/\",\"iv\":\"XL79R/S/VSgOOT/6\",\"ciphertext\":\"qCzt/aTzJz18hTghcZPJAw3INQcFZspUOHYCda18jRP/15BSeRzp6JDmDLTdyiJqyk/docLQXW/fpGSBmDmDX3IQAJVPGG5bVZ/PWWNUTeoPjZTxR3s/iJWMT5P0/CO7ifQWn5xetyw+6qesTsGwtbDiBC57ysz6SN3OTldSawW94l3fV0gMj+eefjbKoVcBWhQzBbhhlOjZ5Z+7QOjl3r22LxuNQHTiz8cc0+j01hTagLQFi647p121Itj8HWffOLwcy7wZhamhoT4ipcIfCUC/vXI/RDSYcAafmnT7HXbFb4XOk8ABPSCc6zvxsHBr4txe69poW1k14YtuSpbiTPXWCcgqZ4M69d7G0dttSzNbAhCf6DuhyIBSLttF5D+XIsdl3xruNlChzeWPN5RtY2mprvr5n19bWXBiZELnvsHVctbvlLkKZUVoUYmLJLP3mEndZEmcFoTUE1uMQ7YNy+FDa+fX9aUASBqNmbAOZktXqui3\"},{\"correct\":182,\"n\":240,\"score_sha256\":\"a91a1916756b3deea64ada5ed6c2271f820435fd2c6437d2364c91eec57b4623\",\"predictions_sha256\":\"80b5401d621b8e3b1d33466b81e3fdbc6c40227ff9f1c4ff4968237bb9fb66bb\",\"benchmark\":{\"protocol\":\"dase7506-sql-repair-v1\",\"benchmark\":\"spider-sql-repair-public-evaluation-v3\",\"manifest_sha256\":\"bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc\",\"bank_sha256\":\"598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c\",\"references_sha256\":\"8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506\",\"scorer_sha256\":\"87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b\",\"executor_sha256\":\"4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471\"},\"model\":{\"kind\":\"report\",\"has_adapter\":true}}]",
+      "edited_after_review": false,
+      "review_labels": [],
+      "artifact_issue": 468,
       "artifact_access": {
         "code": null,
         "checkpoint": null
