@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-11-29T10:27:50.203Z",
+  "generated_at": "2026-11-29T10:28:17.959Z",
   "submissions": [
     {
       "number": 1,
@@ -11485,7 +11485,7 @@
         "has_adapter": false
       },
       "artifact_status": "received",
-      "status": "self-reported",
+      "status": "withdrawn",
       "created_at": "2026-11-29T10:27:36Z",
       "signature": "[\"mp3\",80,null,null,\"3036707422\",{\"algorithm\":\"RSA-OAEP-256+AES-256-GCM\",\"key_id\":\"7506-2026-v1\",\"wrapped_key\":\"oc8znhSrLLIWeEsSryxIkbbSM5RRSyVU1KpFd4BXbTXwg0IMq2RS1sBUbE1wj7XGZOym/hD17up3SNZTn+0L8xz61UJNVKjZF+s1MS/tm9EXFcZ5KOq+/hLBRdd1hpPLOUDVD5voll2tJAtRNxANGItkAztEWCJ8c+Lw1biHxJcAdcWp0nPjOxOfVvykaCUYG3KcoqpFQlqx9Rr4mlonoq/WS3jD7FK+kpeCj3QC4hDXKrMgIVlOUOwiVb/bKVbNIPrqT5bhz1TqWuwTdTevWJOrH30IETFRyloxmwwOzyMCPJhVzLrVIW/3kV2DyN+2p1CI5aZLJk6OKnDgy2wrSjJqxFUeN2yyh8qVFL9qFAHqL+pGZ5m7XWytJ1jCaurAdII7/UKQ0yoEbscpCPAkdpk+iyxZel5Fr6T+Ss0ttPlGqV3Wzp+qT4DPKhN46qhglaslh3NVD/D52pSJCm4drmwi4LhQ6sZLma3h9m1rrzgAl/xOiSwoLozjHCkl8ZrY\",\"iv\":\"CT7uJLZsu5NxLCaf\",\"ciphertext\":\"MGLuabfzRalcjnUx/I2/wVTAe5OlWXlg2WnwtWJo7drpRaL5gUOtUdsd4jOS/ZgtdlHwg3elHf9NBFR0/1tc0UwTRYXrl826V2jOEyyOhGwCrkDviLGAjS75iNS4BlcDaWw7u23cVo9itXHXgGpDbF43K7XC2Ojpd1JuSVa4VmuOkquSUMOXKwpWMKcFuk5NA5cFAKq5M0lGF7MSJzyluYFRXp0srE3zSaKddI+ATs2FqVDnlfKsU/RXhg9fOEk75dk9d+kb0C5v/xe9REten7hYKole6VnXBzo2oWzo72cxyvSPkmXq0oFuQhbfDZqcY43gAEXG/Oc/\"},{\"correct\":192,\"n\":240,\"score_sha256\":\"8c50afbb5895f03fc783dc0b98fc1443bb6c03227ba3793bde4a623dcf299ce8\",\"predictions_sha256\":\"8dcfc2ad179c5ba27b40937c34a2786c86761696a631c3f123194ec558734fa4\",\"benchmark\":{\"protocol\":\"dase7506-sql-repair-v1\",\"benchmark\":\"spider-sql-repair-public-evaluation-v3\",\"manifest_sha256\":\"bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc\",\"bank_sha256\":\"598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c\",\"references_sha256\":\"8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506\",\"scorer_sha256\":\"87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b\",\"executor_sha256\":\"4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471\"},\"model\":{\"kind\":\"report\",\"has_adapter\":false}}]",
       "edited_after_review": false,
