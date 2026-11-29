@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-11-29T08:21:26.990Z",
+  "generated_at": "2026-11-29T08:33:16.907Z",
   "submissions": [
     {
       "number": 1,
@@ -11323,6 +11323,48 @@
       "edited_after_review": false,
       "review_labels": [],
       "artifact_issue": 454,
+      "artifact_access": {
+        "code": null,
+        "checkpoint": null
+      },
+      "review_request_total": 0,
+      "review_request_count": 0,
+      "review_flag": false
+    },
+    {
+      "number": 455,
+      "author": "Near0324",
+      "student_id": "3036706478",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/455",
+      "project": "mp3",
+      "score": 87.08333333333333,
+      "code_url": null,
+      "checkpoint_url": null,
+      "correct": 209,
+      "n": 240,
+      "model_kind": "report",
+      "score_sha256": "374d42db0a1384827ef39fd482b74ac9dec6a2e35fdcd50d72af47ba20b3ac21",
+      "predictions_sha256": "0303bddcdd7b05f737749b7dfa84ec7f2908b73f00e69b125955b9df91bd0b48",
+      "benchmark": {
+        "protocol": "dase7506-sql-repair-v1",
+        "benchmark": "spider-sql-repair-public-evaluation-v3",
+        "manifest_sha256": "bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc",
+        "bank_sha256": "598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c",
+        "references_sha256": "8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506",
+        "scorer_sha256": "87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b",
+        "executor_sha256": "4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471"
+      },
+      "model": {
+        "kind": "report",
+        "has_adapter": false
+      },
+      "artifact_status": "received",
+      "status": "self-reported",
+      "created_at": "2026-11-29T08:33:02Z",
+      "signature": "[\"mp3\",87.08333333333333,null,null,\"3036706478\",{\"algorithm\":\"RSA-OAEP-256+AES-256-GCM\",\"key_id\":\"7506-2026-v1\",\"wrapped_key\":\"WGx8DMN8fJqHlmA7d5eQKQOh7dxSWIu0XL1bE9jWdc5eUoDLvzU46TeyPTMf8714vmjmMGTFahYvpiyb9uCk4wnLE1sqfmjVP12/kLa0V2K6Wjavc8KxrBbQxKKtEFWOldJ0eDuwxGQnH//VJvzkYhsIp6nh+rg/furN36YY29EczliZrcksr+XObkh/rB6owRTlVLB1kMsgyplVcU2AQaUG9fVe19g4ZCvtcKAQU7aoyYOwL2hEhPbKcy0+hWfd4oj6auxsnuRkWq1n+spILn0NUdQd23u2rCA5+l7mmL2Nq7iFupDvGuh8yiG7LOOidPdsar/In7449xepRVxin0eg1anc8Lr6cEhRKWa/IGnzhshAPV3YKsTWiAd/OXSRVy7SekEnloONXd2TGshoG30Z21NpwY2BEZnswDm/ZsQpKOVeenV1pyZ3P0Ps2C7JxEQJE+lvsjKpo63DckDlQ3on/kt+CQ9YqR5oG6WDx9rkDLxHuG2XyELh+nEXhVWP\",\"iv\":\"q8KYBxclX767Wx7t\",\"ciphertext\":\"fN11fSIx50o6l6lFXzQ6q1QwAC8XXkOqa01I4InpSd6oc6cSyuDltS2hQIrw2R12gvs34GhVHtgfXd80JnWwFVI90ZI6wR9uENn0YA5eDGxybT3XF47TtDHc+AX0B+UwEGJYq6H/llHuo+LkFmEyqCqaAPXMYg9AMIf5hwje5u0/grXte5jU4ebMTs7GnjeNWjDZTq9lxr9Q/KulLTLzOt9n1VKsFRIhtGZvF/YtyA==\"},{\"correct\":209,\"n\":240,\"score_sha256\":\"374d42db0a1384827ef39fd482b74ac9dec6a2e35fdcd50d72af47ba20b3ac21\",\"predictions_sha256\":\"0303bddcdd7b05f737749b7dfa84ec7f2908b73f00e69b125955b9df91bd0b48\",\"benchmark\":{\"protocol\":\"dase7506-sql-repair-v1\",\"benchmark\":\"spider-sql-repair-public-evaluation-v3\",\"manifest_sha256\":\"bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc\",\"bank_sha256\":\"598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c\",\"references_sha256\":\"8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506\",\"scorer_sha256\":\"87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b\",\"executor_sha256\":\"4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471\"},\"model\":{\"kind\":\"report\",\"has_adapter\":false}}]",
+      "edited_after_review": false,
+      "review_labels": [],
+      "artifact_issue": 455,
       "artifact_access": {
         "code": null,
         "checkpoint": null
