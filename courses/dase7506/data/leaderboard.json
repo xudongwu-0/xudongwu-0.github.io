@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-11-29T10:29:12.327Z",
+  "generated_at": "2026-11-29T11:02:59.656Z",
   "submissions": [
     {
       "number": 1,
@@ -11533,6 +11533,48 @@
       "edited_after_review": false,
       "review_labels": [],
       "artifact_issue": 459,
+      "artifact_access": {
+        "code": null,
+        "checkpoint": null
+      },
+      "review_request_total": 0,
+      "review_request_count": 0,
+      "review_flag": false
+    },
+    {
+      "number": 460,
+      "author": "CARDINAL-02",
+      "student_id": "3036708610",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/460",
+      "project": "mp3",
+      "score": 83.33333333333333,
+      "code_url": null,
+      "checkpoint_url": null,
+      "correct": 200,
+      "n": 240,
+      "model_kind": "report",
+      "score_sha256": "13846f827db328f1ab353247ad95244d587682acd4d673eb69a23f426aae65c3",
+      "predictions_sha256": "9b59e4e103c43fde94d482978e54a15f57471b46d9203d8492fba96d6cfc0a67",
+      "benchmark": {
+        "protocol": "dase7506-sql-repair-v1",
+        "benchmark": "spider-sql-repair-public-evaluation-v3",
+        "manifest_sha256": "bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc",
+        "bank_sha256": "598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c",
+        "references_sha256": "8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506",
+        "scorer_sha256": "87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b",
+        "executor_sha256": "4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471"
+      },
+      "model": {
+        "kind": "report",
+        "has_adapter": true
+      },
+      "artifact_status": "received",
+      "status": "self-reported",
+      "created_at": "2026-11-29T11:02:45Z",
+      "signature": "[\"mp3\",83.33333333333333,null,null,\"3036708610\",{\"algorithm\":\"RSA-OAEP-256+AES-256-GCM\",\"key_id\":\"7506-2026-v1\",\"wrapped_key\":\"zrAS1N5syABLlJ/g1bChxFH4hJxuZpIFRZsVwrE1eQ3gCClIqV02nReTQMBeWpHV3f9vN6iKoCG6Zn/A28jc0/8Vg84srB1UjJOwo5nZ9Zd0JdJZ25pkve0MlReoId+TUc5sDZSRg/VMO5XV3A0zgiI7wDk0opECAi31PN+PILLc5LnpQ5Nb5EfCVwKauGNFfYm1svkR20Sh8/804BqyLo5L1J+oK1zR4m8xmwTKJ+suR3ibbGgH4cr87na36f48cYIuGPZi1rHtQijv7nZGXKZx/xyzFRC2uCLQ+KROrrE0V9UyDP3offyE62LaIDwlQ7pKOO1uOqtBgksrLASk5UgK3HPEsUEGxH9ovEPSNADCO6qSGdeeA1KptGgKhF9snDjsBMCCsiSc15H2EwUKm6wM2xsbT25J0I1AdSptX9NWR8yEmTNWbutkBa51g3JY/PbZxIFeJk8BE1oiy7ya8OIj4zvhT2qyrVm7H0qKox7OM3N67E4wgUgFEKFkvlye\",\"iv\":\"hyOR4xQdqc1VwZTE\",\"ciphertext\":\"EG/fn+B1mYwf2qQlafTb2n0o0Uqiu+lStu+PEXtcQ+sW9C0dM9o98MAz9PfKybj+8cy1ZHZIsY9lp/VKMmDntkJ+WlPysTJsRuqnZqViSuvU48n/m8IhaGuFB8LsUaorLGOiu2botJSiwaAUnBA049xfcqdIi62RV+i7r8Oz6EhSoU+ikCfsujnD+dnU+9CzrsULEwJVUhGwO2V2KFETVODHC1WZzxmr4ypVlYv3gGaNiVTHt4OI5FnTiBXbu77bvR/nMm9+m7dZSmvefRDECNyIKNhJJCYQ03s3eQGZnkj3wJ5gnn4UnuWVogJpxx05cDZnOZqrb//JVzuCnHv6Oznhk7o6M6AAFarTNbvZmu14F4/Q0Y3pz18IepF7p9ywpVRXPDZki9sVgnx5G/F+0gKFSj7TEVSw/Ik98FdHql5n80QwSyBoMUhdqWoAuGP+rJw8lu0cwi51qTTWR774U4gdWooD9eqqaPFkTSmzAnOCkaD4aeawLucPcrWW1Q9BVhV6gi3gU3P56UeWeXbVFaTLy9mMEIT3\"},{\"correct\":200,\"n\":240,\"score_sha256\":\"13846f827db328f1ab353247ad95244d587682acd4d673eb69a23f426aae65c3\",\"predictions_sha256\":\"9b59e4e103c43fde94d482978e54a15f57471b46d9203d8492fba96d6cfc0a67\",\"benchmark\":{\"protocol\":\"dase7506-sql-repair-v1\",\"benchmark\":\"spider-sql-repair-public-evaluation-v3\",\"manifest_sha256\":\"bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc\",\"bank_sha256\":\"598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c\",\"references_sha256\":\"8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506\",\"scorer_sha256\":\"87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b\",\"executor_sha256\":\"4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471\"},\"model\":{\"kind\":\"report\",\"has_adapter\":true}}]",
+      "edited_after_review": false,
+      "review_labels": [],
+      "artifact_issue": 460,
       "artifact_access": {
         "code": null,
         "checkpoint": null
