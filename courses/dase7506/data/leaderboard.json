@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-11-30T15:59:15.289Z",
+  "generated_at": "2026-11-30T18:27:47.693Z",
   "submissions": [
     {
       "number": 1,
@@ -14118,7 +14118,7 @@
   "phases": {
     "mp1": "complete",
     "mp2": "complete",
-    "mp3": "scores"
+    "mp3": "review"
   },
   "review_requests": [
     {
