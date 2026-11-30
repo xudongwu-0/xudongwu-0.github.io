@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-11-30T07:20:41.186Z",
+  "generated_at": "2026-11-30T09:07:22.870Z",
   "submissions": [
     {
       "number": 1,
@@ -12373,6 +12373,48 @@
       "edited_after_review": false,
       "review_labels": [],
       "artifact_issue": 479,
+      "artifact_access": {
+        "code": null,
+        "checkpoint": null
+      },
+      "review_request_total": 0,
+      "review_request_count": 0,
+      "review_flag": false
+    },
+    {
+      "number": 480,
+      "author": "echomisty",
+      "student_id": "3030150237",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/480",
+      "project": "mp3",
+      "score": 79.16666666666667,
+      "code_url": null,
+      "checkpoint_url": null,
+      "correct": 190,
+      "n": 240,
+      "model_kind": "report",
+      "score_sha256": "2987f5ac3aaf691d0bb613f4230a5c3ac5b0a49ab8e56ffd6b23d6ad8834c7ea",
+      "predictions_sha256": "7bc722186d24ac65e7339f9b999d6aa24e269b663d64f3d385536c031e59cdbc",
+      "benchmark": {
+        "protocol": "dase7506-sql-repair-v1",
+        "benchmark": "spider-sql-repair-public-evaluation-v3",
+        "manifest_sha256": "bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc",
+        "bank_sha256": "598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c",
+        "references_sha256": "8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506",
+        "scorer_sha256": "87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b",
+        "executor_sha256": "4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471"
+      },
+      "model": {
+        "kind": "report",
+        "has_adapter": true
+      },
+      "artifact_status": "received",
+      "status": "self-reported",
+      "created_at": "2026-11-30T09:07:05Z",
+      "signature": "[\"mp3\",79.16666666666667,null,null,\"3030150237\",{\"algorithm\":\"RSA-OAEP-256+AES-256-GCM\",\"key_id\":\"7506-2026-v1\",\"wrapped_key\":\"h8DuS0HDN/X/u9b4zmWGqhQTNXuJ3d6JuEfKOE2h/g3ILICbiVPhU1nr03S/2NUWiFbSzfL/4mf58VZUU0Qqqbr+DMbMAKz6eottchLUe+ClIt8sD7zeh9ecDKqk8W+kt4XVR0s+IPe4AD4KGofL0IZeM9V3bQFzDFff/koXDsQweFVjyFf3GjQ1NFyjgdugwxlg5mujjnSjpw2Ryl7hJgeWZmhBuw2h/aE+Vwi91LX37EI9mbpDc13IgG03EJ2EIQUBdn8cWW0ZVePdLEoQCMMGfjmbHGSjuH1UkBChXPwFrVM+FmUKPLN15y5Yq795axnPWYn16KW7G0vacSsLytsEEJHmgLLHhfQsOMfrgCtTVmSggy5k24ynDyTFMNG5zOWYNiY1VMGIFpXPU0wOfRbyGi0GqsK2kpQnNC4i/uNZZWnsZ2Yt6zflmNfhYiD61e2LPc0hRoGM884Rq65bxO+++x1AcgK8jOxDBVZEWeohoQcaDaj+c/U3iTdvQann\",\"iv\":\"AvKmvV0uIizaiWA8\",\"ciphertext\":\"zG17Gy5T9oEKejcBitU4AFYMHtBMSKn5paFb8F63+dEzPPb9jvObcPbPXIVeg2CYUeNm5ljvUW/i+M5ReRwqzsjXyBKDdnGLTnsCmAW9+Mfqehd2HRIEXeeB3s2ObGGChva7LsK9Y8lKDkcernkpk3PZy+XI8hMqeo+4TBvAGOBrWms7KDIasbiocxYOB8EEPNt+8lJuAmCv7Q7VO6Bva0JEPYIjsgG76OQG2jaobB38klAbpLAya0EgQNvKpax5h7V8GoBpEL3vB9RpJqTw8MTU94qAsoac+0yPn0h3/+i/ULgu8IWjI1w3sgD78cdWLk53f9SQENsK/ndOYNyKxEs5zrmoWjhVf0iBBQ0qF3SmihWPlJ7fk7bFjAjVR3qFDR//wqrl2VAqkp4n7OGTjNbOlcuz3H7f1hd/H1aS2/EwoJt0a5v0c0iakX1HGd5uID+ZjUSNwEnV+SnnJHy5TJp2KfeNUp6d+k9e1Afn/rhG9IZUk9/VG1gK/TJtgpKD3lP9OlfX\"},{\"correct\":190,\"n\":240,\"score_sha256\":\"2987f5ac3aaf691d0bb613f4230a5c3ac5b0a49ab8e56ffd6b23d6ad8834c7ea\",\"predictions_sha256\":\"7bc722186d24ac65e7339f9b999d6aa24e269b663d64f3d385536c031e59cdbc\",\"benchmark\":{\"protocol\":\"dase7506-sql-repair-v1\",\"benchmark\":\"spider-sql-repair-public-evaluation-v3\",\"manifest_sha256\":\"bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc\",\"bank_sha256\":\"598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c\",\"references_sha256\":\"8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506\",\"scorer_sha256\":\"87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b\",\"executor_sha256\":\"4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471\"},\"model\":{\"kind\":\"report\",\"has_adapter\":true}}]",
+      "edited_after_review": false,
+      "review_labels": [],
+      "artifact_issue": 480,
       "artifact_access": {
         "code": null,
         "checkpoint": null
