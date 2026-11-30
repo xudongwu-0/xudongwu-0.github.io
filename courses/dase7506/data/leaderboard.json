@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-11-30T02:53:49.145Z",
+  "generated_at": "2026-11-30T04:12:50.144Z",
   "submissions": [
     {
       "number": 1,
@@ -12163,6 +12163,48 @@
       "edited_after_review": false,
       "review_labels": [],
       "artifact_issue": 475,
+      "artifact_access": {
+        "code": null,
+        "checkpoint": null
+      },
+      "review_request_total": 0,
+      "review_request_count": 0,
+      "review_flag": false
+    },
+    {
+      "number": 476,
+      "author": "yechengyuan011201-max",
+      "student_id": "3036707563",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/476",
+      "project": "mp3",
+      "score": 79.16666666666667,
+      "code_url": null,
+      "checkpoint_url": null,
+      "correct": 190,
+      "n": 240,
+      "model_kind": "report",
+      "score_sha256": "0453d626fdfc820bb2d5f9fed917c4e98c437784e603b666db6a8b3532ab13b3",
+      "predictions_sha256": "80c862be33d6833931a47d11e83a5ad65bca06bdf8d248c4dd22d09ae9feed46",
+      "benchmark": {
+        "protocol": "dase7506-sql-repair-v1",
+        "benchmark": "spider-sql-repair-public-evaluation-v3",
+        "manifest_sha256": "bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc",
+        "bank_sha256": "598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c",
+        "references_sha256": "8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506",
+        "scorer_sha256": "87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b",
+        "executor_sha256": "4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471"
+      },
+      "model": {
+        "kind": "report",
+        "has_adapter": true
+      },
+      "artifact_status": "received",
+      "status": "self-reported",
+      "created_at": "2026-11-30T04:12:37Z",
+      "signature": "[\"mp3\",79.16666666666667,null,null,\"3036707563\",{\"algorithm\":\"RSA-OAEP-256+AES-256-GCM\",\"key_id\":\"7506-2026-v1\",\"wrapped_key\":\"PLd7ELXSXXvgFGC8AuUcAPdv/2dQQ0HlEMjQJtOWZX+EhF7c/IYqsShZxHrXlOURbEiD7aM8g16E2gJrqOudyXxpsf8Yz+MvU+zady7lB8aySg28gXuGSDZEiy+i7YnH6gnII/DPuCooJb4TIRUY41bSv54hp7bjZpOVqJGDSubCaWVfTdWh75jfUcftfskuuzLIfowg3NaDWyo1Ob28cMahMh+Ky+Ks85Qa+aBR92KQToNSXeVl86IDWovjAr4g4Aq7aauPC9ROzdUrC4yZ4s3Nz/M/iqIBNFjMQXdRFf10evF9Ytf6slPG2S6Aj9M3QZ4ZiZbwpUri6R+RPvqTQcDCXl3r3m6y/uqYdRxj1vdts7fOwfB1isEQhWkEMWqHGvWYCVejw4ltpLGQNlsFySQGZdUoXgr+adCThTcQ4s7pdOZeVun8VtM5DujXCI4/42ti/LB2ywm/ayX1YBBW4H+ClBCePl4rdEPm9cnc4VrD/ooLY1V6L2LNVjYmlAV4\",\"iv\":\"xjytcQG4+G8eyynH\",\"ciphertext\":\"wpHXOFRt1X5F68AnycXKLcd9yFnNelAnUF9rEgNqg3Cp/Qv8ewA9yThWchlqmZ8zG3BTf2qaeIdpGuBbT5Z3ys7/k178LKY4zmtwzAwYpshWEqKCjbB/sPGahU8NUdUwEtahwKoHIpZyS237/WrHEzRvnU2fmxTV6DAMrrsZMp6hbjLoU+ugoi+xYN/adam6H1XyL6aRn2d1s4v/Xr9w32dDs3IqZSQiFYu5YieWVCUJIGllk9r+dzXlxXdIiOV+C75g1WmDa3V8RhhBI0ovingyCHONj9wQo2XAxtYbc4M13atGRr8EvUJL3sYQ7t9NL3m9m7xFk9RCUcdRHIZb/fdihc8p6uubeYD7crmEk9blP6VYluqgO44O0OfiuHOkMvTJO/oKW21SuIJYmOIxsqVsFttmkgPbMNMbZNmUqSwLxmgesJZEkpsn1p262v8nGxLQpB0hFt3BT8ArGVuc1YAaFwMaqX4uX+37qt3QnoQpuN48dHWoXsdEbGn6ZgzR5tMuhg==\"},{\"correct\":190,\"n\":240,\"score_sha256\":\"0453d626fdfc820bb2d5f9fed917c4e98c437784e603b666db6a8b3532ab13b3\",\"predictions_sha256\":\"80c862be33d6833931a47d11e83a5ad65bca06bdf8d248c4dd22d09ae9feed46\",\"benchmark\":{\"protocol\":\"dase7506-sql-repair-v1\",\"benchmark\":\"spider-sql-repair-public-evaluation-v3\",\"manifest_sha256\":\"bf7a517249ebe31b9cad8cbf5d6598fde98316d89f9aa1172cae3ad83289a6bc\",\"bank_sha256\":\"598b1a072a47cdcf7308dc5646ae2bffd356390ab8df533510b69f2c884d712c\",\"references_sha256\":\"8be5f2746ee324d6b4b880dd84a2f8de56fa540af08e93842c0476adec581506\",\"scorer_sha256\":\"87870af26173fbe6d8994e4de179fb272ef1fadf7dcaafc2e7b4c814c61ec95b\",\"executor_sha256\":\"4ecc3839728d68bd83f0d2a52cdd8392fd76dbaec3e54a19422118dee587b471\"},\"model\":{\"kind\":\"report\",\"has_adapter\":true}}]",
+      "edited_after_review": false,
+      "review_labels": [],
+      "artifact_issue": 476,
       "artifact_access": {
         "code": null,
         "checkpoint": null
