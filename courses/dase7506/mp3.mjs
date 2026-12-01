@@ -76,6 +76,11 @@ function render() {
     materials.append(links,issueLink(row));
     const status=element('td');
     status.append(element('span',STATUS[row.status]||row.status,`badge ${row.status}`));
+    if(row.late_submission && row.status!=='late') {
+      const late=element('span',STATUS.late,'badge late');
+      late.title='Recorded after the score deadline. Any grading penalty is determined separately by the instructor.';
+      status.append(element('br'),late);
+    }
     const review=element('td'), button=element('button','Peer Review Report','text-button');
     button.type='button'; button.disabled=phase!=='review' || !row.code_url;
     button.addEventListener('click',()=>openChallenge(row)); review.append(button);

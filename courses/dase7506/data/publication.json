@@ -2651,6 +2651,28 @@
       "review_ends_at": "2026-12-07T16:00:00.000Z",
       "entries": [
         {
+          "submission": 519,
+          "author": "xudongwu-0",
+          "student_id": "3036802038",
+          "score": 84.16666666666667,
+          "code_url": "https://drive.google.com/file/d/1gSxuoBGERaQdiM7XIMclm7nEMkOjkw57/view?usp=drivesdk",
+          "checkpoint_url": "https://drive.google.com/file/d/1gSxuoBGERaQdiM7XIMclm7nEMkOjkw57/view?usp=drivesdk",
+          "artifact_issue": null,
+          "instructor_accepted": true,
+          "late_submission": true
+        },
+        {
+          "submission": 520,
+          "author": "xudongwu-0",
+          "student_id": "3036843484",
+          "score": 85,
+          "code_url": null,
+          "checkpoint_url": null,
+          "artifact_issue": null,
+          "instructor_accepted": true,
+          "late_submission": true
+        },
+        {
           "submission": 386,
           "author": "xudongwu-0",
           "score": 36.666666666666664,
