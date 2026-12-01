@@ -2645,6 +2645,1020 @@
           "artifact_issue": 385
         }
       ]
+    },
+    "mp3": {
+      "published_at": "2026-12-01T01:32:01.973Z",
+      "review_ends_at": "2026-12-07T16:00:00.000Z",
+      "entries": [
+        {
+          "submission": 386,
+          "author": "xudongwu-0",
+          "score": 36.666666666666664,
+          "code_url": "https://xudongwu-0.github.io/courses/dase7506/mp2/",
+          "checkpoint_url": null,
+          "artifact_issue": 386
+        },
+        {
+          "submission": 387,
+          "author": "gy13687638535-design",
+          "score": 72.91666666666667,
+          "code_url": "https://github.com/gy13687638535-design/DASE7506-MP3-SQL-Repair/archive/7b6ba20f79a2731fc5b1db24888cfb8205c70476.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 387
+        },
+        {
+          "submission": 388,
+          "author": "Devin-Lo1",
+          "score": 81.25,
+          "code_url": "https://github.com/Devin-Lo1/dase7506-mp3-sql-repair/releases/download/v1-195of240/dase7506-mp3-3036802959-195of240-v1.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 388
+        },
+        {
+          "submission": 389,
+          "author": "gy13687638535-design",
+          "score": 75.83333333333333,
+          "code_url": "https://github.com/gy13687638535-design/DASE7506-MP3-SQL-Repair/archive/e65c1f5ac5ef40bc5f20388a43c1d8ec1c46904e.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 389
+        },
+        {
+          "submission": 390,
+          "author": "lintao-yang",
+          "score": 76.25,
+          "code_url": "https://github.com/lintao-yang/dase7506-mp3-SQL/releases/download/v1.1/DASE7506_MP3_submission_v2.zip",
+          "checkpoint_url": "https://github.com/lintao-yang/dase7506-mp3-SQL/releases/download/v1.1/DASE7506_MP3_adapter.zip",
+          "artifact_issue": 390
+        },
+        {
+          "submission": 391,
+          "author": "Dylan0528",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/Dylan0528/DASE7506-Project3/releases/download/v1.0.0/sql-repair-agent-source.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 391
+        },
+        {
+          "submission": 392,
+          "author": "XINZHEWANG-HKU",
+          "score": 80.41666666666667,
+          "code_url": "https://github.com/XINZHEWANG-HKU/7506-mp3/blob/main/mp3_submission_80_42.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 392
+        },
+        {
+          "submission": 393,
+          "author": "CARDINAL-02",
+          "score": 81.66666666666667,
+          "code_url": "https://raw.githubusercontent.com/CARDINAL-02/DASE7506-MP2-Submission/bd8c5f2d084b441c45528c8fb9acc1dd6a464875/mp3-v48-E69-source.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/CARDINAL-02/DASE7506-MP2-Submission/bd8c5f2d084b441c45528c8fb9acc1dd6a464875/mp3-v48-E69-lora.zip",
+          "artifact_issue": 393
+        },
+        {
+          "submission": 394,
+          "author": "ig1a",
+          "score": 74.58333333333333,
+          "code_url": "https://raw.githubusercontent.com/ig1a/dase7506-mp3/2c5a59a2a614b01bce8fd980adf2f2a682f646f6/DASE7506-MP3-179-final-1ff55dfdbac92084.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 394
+        },
+        {
+          "submission": 395,
+          "author": "friedfish819",
+          "score": 74.16666666666667,
+          "code_url": "https://github.com/user-attachments/files/35126856/DASE7506_MP3_submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 395
+        },
+        {
+          "submission": 396,
+          "author": "huangxv133",
+          "score": 67.5,
+          "code_url": "https://github.com/huangxv133/dase7506-mp3-submission-3036705931/raw/52374a9e582ac171bafe980e89ff57f02a6bce70/MP3_SQL_submission_export_v2.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 396
+        },
+        {
+          "submission": 397,
+          "author": "lelel-viola",
+          "score": 80.83333333333333,
+          "code_url": "https://raw.githubusercontent.com/lelel-viola/7506_XI_YOURAN_miniproject3/4b8f2991eb24c8e9e62cf90e966d84d513538150/finalmodel-submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 397
+        },
+        {
+          "submission": 398,
+          "author": "abccase",
+          "score": 79.16666666666667,
+          "code_url": "https://github.com/abccase/DASE7506-MP3/releases/download/v1.0.0/source-submission-v1.0.0.zip",
+          "checkpoint_url": "https://github.com/abccase/DASE7506-MP3/releases/download/v1.0.0/lora-adapter-v13_r32.zip",
+          "artifact_issue": 398
+        },
+        {
+          "submission": 399,
+          "author": "vectorBH6",
+          "score": 79.58333333333333,
+          "code_url": "https://raw.githubusercontent.com/vectorBH6/HKU_DASE7506_MP3/7f874c164b46302b3dcc61fd67bb0d10a690f6ed/dist/v12/source.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/vectorBH6/HKU_DASE7506_MP3/7f874c164b46302b3dcc61fd67bb0d10a690f6ed/dist/v12/adapter.zip",
+          "artifact_issue": 399
+        },
+        {
+          "submission": 400,
+          "author": "KokoNAa",
+          "score": 81.66666666666667,
+          "code_url": "https://raw.githubusercontent.com/KokoNAa/7506_mp3/973462c5ee36017ad1bcf7876efc58a4c3de3ff4/artifacts/mp3-source-196.zip",
+          "checkpoint_url": "https://huggingface.co/Fengqinfeng/7506_mp3/resolve/5fc29cb0839b73a89a2ea29abba4e97ff6782f18/mp3-lora-196.zip",
+          "artifact_issue": 400
+        },
+        {
+          "submission": 401,
+          "author": "JINWEI-1031",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/JINWEI-1031/mp3-dase7506/releases/download/mp3-197-v3/mp3-197-source.zip",
+          "checkpoint_url": "https://github.com/JINWEI-1031/mp3-dase7506/releases/download/mp3-197-v3/mp3-197-adapter.zip",
+          "artifact_issue": 401
+        },
+        {
+          "submission": 402,
+          "author": "JINWEI-1031",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/JINWEI-1031/mp3-dase7506/releases/download/mp3-197-v3/mp3-197-source.zip",
+          "checkpoint_url": "https://github.com/JINWEI-1031/mp3-dase7506/releases/download/mp3-197-v3/mp3-197-adapter.zip",
+          "artifact_issue": 402
+        },
+        {
+          "submission": 403,
+          "author": "star4599",
+          "score": 82.5,
+          "code_url": "https://github.com/star4599/DASE7506-MP3-SQL-Repair/releases/download/MP3/source.zip",
+          "checkpoint_url": "https://github.com/star4599/DASE7506-MP3-SQL-Repair/releases/download/MP3/adapter.zip",
+          "artifact_issue": 403
+        },
+        {
+          "submission": 404,
+          "author": "Ma-Yingyue",
+          "score": 77.08333333333333,
+          "code_url": "https://github.com/Ma-Yingyue/MP3_submission/blob/main/mp3-sql-repair.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 404
+        },
+        {
+          "submission": 405,
+          "author": "5aIit",
+          "score": 80,
+          "code_url": "https://github.com/5aIit/DASE7506-MP3-3036746155/releases/download/v2.1/MP3_source_v2.zip",
+          "checkpoint_url": "https://github.com/5aIit/DASE7506-MP3-3036746155/releases/download/v2.1/MP3_adapter_v2.zip",
+          "artifact_issue": 405
+        },
+        {
+          "submission": 406,
+          "author": "CinephileZ",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/CinephileZ/DASE7506-MP3/releases/download/v1/submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 406
+        },
+        {
+          "submission": 407,
+          "author": "Lmy0415",
+          "score": 80,
+          "code_url": "https://gist.githubusercontent.com/Lmy0415/169038a1d24a1d37b30750cae02331dd/raw/865e913b8bae9b834d11af19beacdc4836046f8e/source.zip",
+          "checkpoint_url": "https://gist.githubusercontent.com/Lmy0415/169038a1d24a1d37b30750cae02331dd/raw/865e913b8bae9b834d11af19beacdc4836046f8e/adapter.zip",
+          "artifact_issue": 407
+        },
+        {
+          "submission": 408,
+          "author": "echomisty",
+          "score": 77.91666666666667,
+          "code_url": "https://raw.githubusercontent.com/echomisty/DASE7506-MP3-Artifacts/14ab21b6c53cbbb6daa7251ca4b684fc133cafc6/project3_source_export.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/echomisty/DASE7506-MP3-Artifacts/14ab21b6c53cbbb6daa7251ca4b684fc133cafc6/project3_lora_adapter.zip",
+          "artifact_issue": 408
+        },
+        {
+          "submission": 409,
+          "author": "kikihejiay-hub",
+          "score": 81.25,
+          "code_url": "https://github.com/kikihejiay-hub/DASE7506_MP3/releases/download/mp3-81_25-v1/final-source-81_25.zip",
+          "checkpoint_url": "https://github.com/kikihejiay-hub/DASE7506_MP3/releases/download/mp3-81_25-v2/final-adapter-81_25.zip",
+          "artifact_issue": 409
+        },
+        {
+          "submission": 410,
+          "author": "zwkcyy",
+          "score": 80.83333333333333,
+          "code_url": "https://github.com/zwkcyy/dase7506-mp3/releases/download/mp3-final-v9/mp3-sql-agent-v9.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 410
+        },
+        {
+          "submission": 411,
+          "author": "zwkcyy",
+          "score": 80.83333333333333,
+          "code_url": "https://github.com/zwkcyy/dase7506-mp3/releases/download/mp3-final-v9/mp3-sql-agent-v9.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 411
+        },
+        {
+          "submission": 412,
+          "author": "zwkcyy",
+          "score": 80.83333333333333,
+          "code_url": "https://github.com/zwkcyy/dase7506-mp3/releases/download/mp3-final-v9/mp3-sql-agent-v9.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 412
+        },
+        {
+          "submission": 413,
+          "author": "McKrispy",
+          "score": 81.25,
+          "code_url": "https://github.com/McKrispy/SQL-repair-agent/releases/download/v1.0/submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 413
+        },
+        {
+          "submission": 414,
+          "author": "3426298310-del",
+          "score": 79.58333333333333,
+          "code_url": "https://gist.githubusercontent.com/3426298310-del/c7ed3fc626dc9556479af9c6d65fc71e/raw/f91f68e7a834546f4d5eb313c486a9dad367fc3b/MP3-source.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 414
+        },
+        {
+          "submission": 415,
+          "author": "WANGZIQI0898",
+          "score": 77.08333333333333,
+          "code_url": "https://github.com/WANGZIQI0898/DASE7506_MP3/releases/download/mp3-submission-v1/DASE7506_MP3.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 415
+        },
+        {
+          "submission": 416,
+          "author": "lu-code-ac",
+          "score": 81.66666666666667,
+          "code_url": "https://raw.githubusercontent.com/lu-code-ac/dase7506-mp3/a8d5edb19044aaaa472272bce794c4473999f70a/project3-final.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 416
+        },
+        {
+          "submission": 417,
+          "author": "wnailinx",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/wnailinx/MiniProject3/releases/download/source/source.zip",
+          "checkpoint_url": "https://github.com/wnailinx/MiniProject3/releases/download/source/qwen3-adapter.zip",
+          "artifact_issue": 417
+        },
+        {
+          "submission": 418,
+          "author": "CARDINAL-02",
+          "score": 82.5,
+          "code_url": "https://raw.githubusercontent.com/CARDINAL-02/DASE7506-MP2-Submission/e2a473c8b4552bee5fa91125cc3ca2f707c60ce4/mp3-v53-E78-cpu-source.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/CARDINAL-02/DASE7506-MP2-Submission/bd8c5f2d084b441c45528c8fb9acc1dd6a464875/mp3-v48-E69-lora.zip",
+          "artifact_issue": 418
+        },
+        {
+          "submission": 419,
+          "author": "Bosco-lab",
+          "score": 83.33333333333333,
+          "code_url": "https://github.com/Bosco-lab/DASE7506_MP3_SQL_student_package/releases/download/v1.0.0/source.zip",
+          "checkpoint_url": "https://github.com/Bosco-lab/DASE7506_MP3_SQL_student_package/releases/download/v1.0.0/adapter.zip",
+          "artifact_issue": 419
+        },
+        {
+          "submission": 420,
+          "author": "laier029",
+          "score": 75.41666666666667,
+          "code_url": "https://raw.githubusercontent.com/laier029/DASE7506-MP3/e896b280b1b9f4952f6be28035b83c264cd8eae6/source-h80-181-e03bf4c3b490.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/laier029/DASE7506-MP3/e896b280b1b9f4952f6be28035b83c264cd8eae6/adapter-h65-982f85bc09e6.zip",
+          "artifact_issue": 420
+        },
+        {
+          "submission": 421,
+          "author": "yuyue2317",
+          "score": 82.5,
+          "code_url": "https://github.com/yuyue2317/DASE7506-MP3/releases/download/v1.0.0/DASE7506_MP3_Final_Submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 421
+        },
+        {
+          "submission": 424,
+          "author": "bob0612",
+          "score": 78.33333333333333,
+          "code_url": "https://github.com/bob0612/Advanced-ML/raw/c751f6dcf84b68def6e5df06a01fb3b6defde644/MP3/mp3-source.zip",
+          "checkpoint_url": "https://github.com/bob0612/Advanced-ML/raw/46bd1f225e7548e81fc77f802a3a20d4e3cda0e7/MP3/mp3-lora-adapter.zip",
+          "artifact_issue": 424
+        },
+        {
+          "submission": 425,
+          "author": "SamTyson0506",
+          "score": 81.25,
+          "code_url": "https://raw.githubusercontent.com/SamTyson0506/DASE7506-MP3-SQL-Repair-Agent/a03f5c0d1dc6dfa01e7231f22d65552945d7e827/artifacts/MP3_SQL_195of240_CPU.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 425
+        },
+        {
+          "submission": 426,
+          "author": "911zyx",
+          "score": 85.41666666666667,
+          "code_url": "https://github.com/911zyx/dase7506-mp3-sql-repair/releases/download/mp3-v1/MP3_RL_schema_source.zip",
+          "checkpoint_url": "https://github.com/911zyx/dase7506-mp3-sql-repair/releases/download/mp3-v1/MP3_RL_schema_adapter.zip",
+          "artifact_issue": 426
+        },
+        {
+          "submission": 427,
+          "author": "vectorBH6",
+          "score": 80.83333333333333,
+          "code_url": "https://raw.githubusercontent.com/vectorBH6/HKU_DASE7506_MP3/9e94552e8810a697187beae3956d3895b5698a66/dist/v17/source.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/vectorBH6/HKU_DASE7506_MP3/9e94552e8810a697187beae3956d3895b5698a66/dist/v12/adapter.zip",
+          "artifact_issue": 427
+        },
+        {
+          "submission": 428,
+          "author": "2wu2",
+          "score": 81.25,
+          "code_url": "https://raw.githubusercontent.com/2wu2/dase7506-mp3/9377ac22cd5f87bcb1a201edc22df242f3159e0a/MP3_SQL_submission_graph.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 428
+        },
+        {
+          "submission": 429,
+          "author": "byao128",
+          "score": 84.16666666666667,
+          "code_url": "https://raw.githubusercontent.com/byao128/dase7506-mp3-submission-20261126/a64cf8077a3e2364ebc76b956f7623e67583bfc3/mp3-3036779750-submission-20261126.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 429
+        },
+        {
+          "submission": 430,
+          "author": "Eillot1031",
+          "score": 82.91666666666667,
+          "code_url": "https://drive.google.com/file/d/11uiyTzWHIsCgeeEyghQ0lCHnWEDPBgwA/view?usp=drive_link",
+          "checkpoint_url": null,
+          "artifact_issue": 430
+        },
+        {
+          "submission": 431,
+          "author": "Henrystation",
+          "score": 82.5,
+          "code_url": "https://gist.githubusercontent.com/Henrystation/18515b3a1f6a883f2dcd923a76b48ced/raw/eb3b44b75d10187263076e3d48e78b4c70215008/mp3-source-edb653dc82c4.zip",
+          "checkpoint_url": "https://gist.githubusercontent.com/Henrystation/18515b3a1f6a883f2dcd923a76b48ced/raw/eb3b44b75d10187263076e3d48e78b4c70215008/mp3-adapter-ad73d6283e70.zip",
+          "artifact_issue": 431
+        },
+        {
+          "submission": 432,
+          "author": "5aIit",
+          "score": 80,
+          "code_url": "https://github.com/5aIit/DASE7506-MP3-3036746155/releases/download/v2.1/MP3_source_v2.zip",
+          "checkpoint_url": "https://github.com/5aIit/DASE7506-MP3-3036746155/releases/download/v2.1/MP3_adapter_v2.zip",
+          "artifact_issue": 432
+        },
+        {
+          "submission": 433,
+          "author": "cygygyg",
+          "score": 81.25,
+          "code_url": "https://github.com/cygygyg/dase7506-mp3/releases/download/mp3-v1/dase7506_mp3_source.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 433
+        },
+        {
+          "submission": 434,
+          "author": "5aIit",
+          "score": 82.5,
+          "code_url": "https://github.com/5aIit/DASE7506-MP3-3036746155/releases/download/v3.1/MP3_source_v3.zip",
+          "checkpoint_url": "https://github.com/5aIit/DASE7506-MP3-3036746155/releases/download/v3.1/MP3_adapter_v3.zip",
+          "artifact_issue": 434
+        },
+        {
+          "submission": 435,
+          "author": "huangxuanqiZora",
+          "score": 81.66666666666667,
+          "code_url": "https://github.com/huangxuanqiZora/dase7506-mp3/releases/download/v1/MP3_submission_export.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 435
+        },
+        {
+          "submission": 436,
+          "author": "Selectoup",
+          "score": 85,
+          "code_url": "https://github.com/Selectoup/dase7506-mp3/releases/download/mp3-v3/MP3-SQL-Repair-v3-7aab4c32f267.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 436
+        },
+        {
+          "submission": 437,
+          "author": "laier029",
+          "score": 81.25,
+          "code_url": "https://raw.githubusercontent.com/laier029/DASE7506-MP3/ab3cc286c4d9058f5886265000ae0752e7ec53b9/source-mp3-195-b9d979aa693a.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/laier029/DASE7506-MP3/e896b280b1b9f4952f6be28035b83c264cd8eae6/adapter-h65-982f85bc09e6.zip",
+          "artifact_issue": 437
+        },
+        {
+          "submission": 438,
+          "author": "binghuaren96",
+          "score": 77.08333333333333,
+          "code_url": "https://github.com/binghuaren96/Dase7506_MP3/releases/download/v1.0.0/mp3-source-99-185.zip",
+          "checkpoint_url": "https://github.com/binghuaren96/Dase7506_MP3/releases/download/v1.0.0/mp3-lora-epoch2.zip",
+          "artifact_issue": 438
+        },
+        {
+          "submission": 439,
+          "author": "wuyimingai2004-cloud",
+          "score": 83.33333333333333,
+          "code_url": "https://raw.githubusercontent.com/wuyimingai2004-cloud/DASE7506_MP3/a8454989f904c407c79dcfcc6b5bfb2808728319/grounded-submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 439
+        },
+        {
+          "submission": 440,
+          "author": "Daisy0322",
+          "score": 87.5,
+          "code_url": "https://github.com/Daisy0322/dase7506-mp3-submission/releases/download/submission-210/submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 440
+        },
+        {
+          "submission": 441,
+          "author": "ethanwang2747",
+          "score": 83.75,
+          "code_url": "https://raw.githubusercontent.com/ethanwang2747/7506_mp3/a8531538d0dc6f5805baebf9a3fbe35ff71275e0/dase7506_mp3_submission_qwen35_final.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 441
+        },
+        {
+          "submission": 442,
+          "author": "jeffrey032420-wq",
+          "score": 81.25,
+          "code_url": "https://github.com/jeffrey032420-wq/dase7506-mp3-sql-repair/releases/download/course-submission/MP3-SQL-Repair-Project-Source.zip",
+          "checkpoint_url": "https://github.com/jeffrey032420-wq/dase7506-mp3-sql-repair/releases/download/course-submission/MP3-SQL-Repair-Project-LoRA.zip",
+          "artifact_issue": 442
+        },
+        {
+          "submission": 443,
+          "author": "michaelleeoo",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/michaelleeoo/DASE7506-MP3/releases/download/v4-82.08/submission_v4.zip",
+          "checkpoint_url": "https://github.com/michaelleeoo/DASE7506-MP3/releases/download/v4-82.08/MP3_SQL_LoRA_82_08.zip",
+          "artifact_issue": 443
+        },
+        {
+          "submission": 444,
+          "author": "CSPeterZz",
+          "score": 80,
+          "code_url": "https://github.com/CSPeterZz/dase7503-mp3/releases/download/v13/dase7506-mp3-v13-source.zip",
+          "checkpoint_url": "https://github.com/CSPeterZz/dase7503-mp3/releases/download/v13/dase7506-mp3-v13-lora.zip",
+          "artifact_issue": 444
+        },
+        {
+          "submission": 445,
+          "author": "qhYu172",
+          "score": 82.5,
+          "code_url": "https://github.com/qhYu172/DASE7506-MP3/releases/download/v6-8250/DASE7506_MP3_v6_8250_source.zip",
+          "checkpoint_url": "https://github.com/qhYu172/DASE7506-MP3/releases/download/v6-8250/DASE7506_MP3_v6_8250_adapter.zip",
+          "artifact_issue": 445
+        },
+        {
+          "submission": 446,
+          "author": "HBrEwba",
+          "score": 80,
+          "code_url": "https://raw.githubusercontent.com/HBrEwba/DASE7506-MP3/72e7d923c2cda28c9192b6d50803b14b538713dc/DASE7506-MP3-HAN%20BORUI.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 446
+        },
+        {
+          "submission": 447,
+          "author": "luoqiu746-stack",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/luoqiu746-stack/MP3_SQL_student_package/releases/download/v18/DASE7506_MP3_V18_Luo_Xinqiu_3036707989.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 447
+        },
+        {
+          "submission": 448,
+          "author": "Coconut-LI",
+          "score": 80,
+          "code_url": "https://github.com/Coconut-LI/dase7506_mini_project3/tree/014ab389818d2dd989e7c3447b31ae6b3e03ec87",
+          "checkpoint_url": null,
+          "artifact_issue": 448
+        },
+        {
+          "submission": 449,
+          "author": "Fanmili-5",
+          "score": 90.41666666666667,
+          "code_url": "https://github.com/Fanmili-5/dase7506-mp3/releases/download/mp3-final/MP3_source_217_of_240.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 449
+        },
+        {
+          "submission": 450,
+          "author": "eaiee4525",
+          "score": 82.5,
+          "code_url": "https://github.com/eaiee4525/dase7506-mp3/releases/download/mp3-final/MP3_submission_198of240.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 450
+        },
+        {
+          "submission": 451,
+          "author": "zyy3267858711-ship-it",
+          "score": 81.25,
+          "code_url": "https://github.com/zyy3267858711-ship-it/DASE7506-MP2-3036779970/tree/main",
+          "checkpoint_url": null,
+          "artifact_issue": 451
+        },
+        {
+          "submission": 452,
+          "author": "qutcal-alt",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/qutcal-alt/DASE7506-MP3/blob/main/dist/source.zip",
+          "checkpoint_url": "https://github.com/qutcal-alt/DASE7506-MP3/blob/main/dist/adapter.zip",
+          "artifact_issue": 452
+        },
+        {
+          "submission": 453,
+          "author": "bob0612",
+          "score": 85.83333333333333,
+          "code_url": "https://raw.githubusercontent.com/bob0612/Advanced-ML/085716a3547aec032c9eaa4e4976bf78f77ad0aa/MP3/submission_source.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/bob0612/Advanced-ML/085716a3547aec032c9eaa4e4976bf78f77ad0aa/MP3/adapter.zip",
+          "artifact_issue": 453
+        },
+        {
+          "submission": 454,
+          "author": "Steeella03",
+          "score": 85,
+          "code_url": "https://github.com/Steeella03/dase7506-mp3/releases/download/mp3-204-v1/DASE7506-MP3-204-of-240.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 454
+        },
+        {
+          "submission": 455,
+          "author": "Near0324",
+          "score": 87.08333333333333,
+          "code_url": "https://github.com/Near0324/DASE75006_miniproject3",
+          "checkpoint_url": null,
+          "artifact_issue": 455
+        },
+        {
+          "submission": 456,
+          "author": "huchangyang2003",
+          "score": 85.83333333333333,
+          "code_url": "https://github.com/huchangyang2003/dase7506-mp3-sql-repair-agent/releases/download/v1.0.0/dase7506-mp3-final.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 456
+        },
+        {
+          "submission": 459,
+          "author": "zjsyxzjsyx",
+          "score": 80,
+          "code_url": "https://github.com/zjsyxzjsyx/dase7506-mp3-submission/raw/c50d79958fc37cac41087cce9c123bb7fa430f66/mp3-source-submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 459
+        },
+        {
+          "submission": 460,
+          "author": "CARDINAL-02",
+          "score": 83.33333333333333,
+          "code_url": "https://raw.githubusercontent.com/CARDINAL-02/DASE7506-MP2-Submission/13cee38a32eec7930044579e1503048ce11aa247/mp3-v63-E89-cpu-source-training-records.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/CARDINAL-02/DASE7506-MP2-Submission/bd8c5f2d084b441c45528c8fb9acc1dd6a464875/mp3-v48-E69-lora.zip",
+          "artifact_issue": 460
+        },
+        {
+          "submission": 462,
+          "author": "CaspianW",
+          "score": 81.66666666666667,
+          "code_url": "https://github.com/CaspianW/QueryMend/releases/download/mp3-final-196/QueryMend-source.zip",
+          "checkpoint_url": "https://github.com/CaspianW/QueryMend/releases/download/mp3-final-196/QueryMend-adapter.zip",
+          "artifact_issue": 462
+        },
+        {
+          "submission": 463,
+          "author": "Aurora-Mi",
+          "score": 87.08333333333333,
+          "code_url": "https://github.com/Aurora-Mi/7506_MP3/releases/download/7506_MP3_submission/submission.zip",
+          "checkpoint_url": "https://github.com/Aurora-Mi/7506_MP3/releases/download/7506_MP3_submission/adapter.zip",
+          "artifact_issue": 463
+        },
+        {
+          "submission": 464,
+          "author": "Wenqi-Ge",
+          "score": 86.25,
+          "code_url": "https://raw.githubusercontent.com/Wenqi-Ge/DASE7506-MP3/b14f77926bd29bb896d29847846792cec436ed0c/DASE7506_MP3_SQL_Repair_Agent_Wenqi_Ge.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 464
+        },
+        {
+          "submission": 465,
+          "author": "Oldmonk-Ji",
+          "score": 87.08333333333333,
+          "code_url": "https://github.com/Oldmonk-Ji/MP3_submission/releases/download/v1.0-209/DASE7506_MP3_source_209.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 465
+        },
+        {
+          "submission": 466,
+          "author": "2wu2",
+          "score": 83.33333333333333,
+          "code_url": "https://github.com/2wu2/dase7506-mp3",
+          "checkpoint_url": null,
+          "artifact_issue": 466
+        },
+        {
+          "submission": 467,
+          "author": "leixingyue-hash",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/leixingyue-hash/DASE7506-MP3/releases/download/mp3-197-v1/MP3_SQL_82_08_Linux.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 467
+        },
+        {
+          "submission": 468,
+          "author": "cheneryang0616-bot",
+          "score": 75.83333333333333,
+          "code_url": "https://github.com/cheneryang0616-bot/dase7506-mp3/releases/download/mp3-lora-ranked-182/7506-mp3-lora-ranked-182-source.zip",
+          "checkpoint_url": "https://github.com/cheneryang0616-bot/dase7506-mp3/releases/download/mp3-lora-ranked-182/7506-mp3-lora-ranked-182-adapter.zip",
+          "artifact_issue": 468
+        },
+        {
+          "submission": 469,
+          "author": "DavidZeng1111",
+          "score": 81.25,
+          "code_url": "https://github.com/DavidZeng1111/mp3/blob/0d1831732f1e033dda77e8c9f27932158c747f86/submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 469
+        },
+        {
+          "submission": 470,
+          "author": "ZOEPH123456789",
+          "score": 75.41666666666667,
+          "code_url": "https://raw.githubusercontent.com/ZOEPH123456789/DASE7506-MP3/c3f4dbdde2630cbf1d9ddbfb999ce07b1a91179b/MP3_source_20261130.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/ZOEPH123456789/DASE7506-MP3/c3f4dbdde2630cbf1d9ddbfb999ce07b1a91179b/MP3_adapter_20261130.zip",
+          "artifact_issue": 470
+        },
+        {
+          "submission": 471,
+          "author": "nowayell",
+          "score": 80.41666666666667,
+          "code_url": "https://github.com/nowayell/DASE7506-MP3-NongWeiyue/releases/download/v1.0.0/DASE7506-MP3-NongWeiyue.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 471
+        },
+        {
+          "submission": 472,
+          "author": "Anchmy",
+          "score": 89.58333333333333,
+          "code_url": "https://github.com/Anchmy/dase7506-mp3-sql-repair-agent/releases/download/v1.0.1/DASE7506_MP3_export.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 472
+        },
+        {
+          "submission": 473,
+          "author": "dhx040204",
+          "score": 77.08333333333333,
+          "code_url": "https://github.com/dhx040204/mp3/releases/download/submission/submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 473
+        },
+        {
+          "submission": 474,
+          "author": "CharAznableKKK",
+          "score": 80.83333333333333,
+          "code_url": "https://github.com/CharAznableKKK/dase7506-mp3/releases/download/v6-final/MP3_SQL_submission_v6.zip",
+          "checkpoint_url": "https://github.com/CharAznableKKK/dase7506-mp3/releases/download/v6-final/MP3_SQL_submission_v6_adapter.zip",
+          "artifact_issue": 474
+        },
+        {
+          "submission": 475,
+          "author": "HaoningMa",
+          "score": 81.66666666666667,
+          "code_url": "https://github.com/HaoningMa/MP3_sql",
+          "checkpoint_url": null,
+          "artifact_issue": 475
+        },
+        {
+          "submission": 476,
+          "author": "yechengyuan011201-max",
+          "score": 79.16666666666667,
+          "code_url": "https://raw.githubusercontent.com/yechengyuan011201-max/MP3_SQL_Final_Source/1df56e5cdb503976bd273862a1006b9e50a3ef55/MP3_SQL_Final_Source.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/yechengyuan011201-max/MP3_Qwen3_0.6B_LoRA_Adapter/3d8c4cf/MP3_Qwen3_0.6B_LoRA_Adapter.zip",
+          "artifact_issue": 476
+        },
+        {
+          "submission": 477,
+          "author": "xuvictor-Liu",
+          "score": 85.41666666666667,
+          "code_url": "https://raw.githubusercontent.com/xuvictor-Liu/dase7506-mp3-submission/878ec4d8127e82d55f21dde2b4136ab3c5505010/DASE7506-MP3-205.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 477
+        },
+        {
+          "submission": 478,
+          "author": "haonanwu869-rgb",
+          "score": 82.5,
+          "code_url": "https://github.com/haonanwu869-rgb/dase7506-sql-repair/archive/c5ee15da5d254604464794c3aee1636e4434dc84.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 478
+        },
+        {
+          "submission": 479,
+          "author": "HerbertLee1026",
+          "score": 83.75,
+          "code_url": "https://raw.githubusercontent.com/HerbertLee1026/DASE7506-MP3-final/251ae675401018d204a341e4b209219e4c7760ef/mp3-source.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 479
+        },
+        {
+          "submission": 480,
+          "author": "echomisty",
+          "score": 79.16666666666667,
+          "code_url": "https://raw.githubusercontent.com/echomisty/DASE7506-MP3-Artifacts/6e595237c47b76535071e157367988fa86dc37d8/project3_source_export.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/echomisty/DASE7506-MP3-Artifacts/6e595237c47b76535071e157367988fa86dc37d8/project3_lora_adapter.zip",
+          "artifact_issue": 480
+        },
+        {
+          "submission": 481,
+          "author": "astr-yuan",
+          "score": 77.91666666666667,
+          "code_url": "https://raw.githubusercontent.com/astr-yuan/DASE7506-MP3-Submission/74a7cc6a0fc0c4cfeb748d5d793c11750a02a208/DASE7506_MP3_3036837215.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 481
+        },
+        {
+          "submission": 482,
+          "author": "felix-xingcheng",
+          "score": 71.66666666666667,
+          "code_url": "https://github.com/felix-xingcheng/dase7506_mp3/releases/download/v1.0.0/DASE7506_MP3_3036800967.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 482
+        },
+        {
+          "submission": 484,
+          "author": "Chhuannn",
+          "score": 77.08333333333333,
+          "code_url": "https://drive.google.com/file/d/13oHrffqPJ1ZVR6_3n_T_152OPaauKKna/view?usp=drive_link",
+          "checkpoint_url": null,
+          "artifact_issue": 484
+        },
+        {
+          "submission": 485,
+          "author": "duxinyu0319",
+          "score": 85.41666666666667,
+          "code_url": "https://github.com/duxinyu0319/DASE7506-MP3/raw/eef630d80e6aadf89df81f8bd21b8e79bbc8f945/MP3_SQL.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 485
+        },
+        {
+          "submission": 486,
+          "author": "mo2130",
+          "score": 78.75,
+          "code_url": "https://raw.githubusercontent.com/mo2130/mp3-submission/c170e4b3f62371c26e77cfd3dae77ff7bab2b6b4/MP3-submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 486
+        },
+        {
+          "submission": 487,
+          "author": "abccase",
+          "score": 83.75,
+          "code_url": "https://github.com/abccase/DASE7506-MP3/releases/download/v1.1.0/source-submission-v1.1.0.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 487
+        },
+        {
+          "submission": 488,
+          "author": "zss019",
+          "score": 83.33333333333333,
+          "code_url": "https://raw.githubusercontent.com/zss019/DASE7506-Project-3/083e82dc1085807ea268302575fc328a5b1e3780/DASE7506-MP3-v76-submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 488
+        },
+        {
+          "submission": 489,
+          "author": "Wanli06",
+          "score": 79.16666666666667,
+          "code_url": "https://github.com/Wanli06/7506-project1/releases/download/MP3houmeiqi/MP3_SQL_Repair_Round4_190_of_240.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 489
+        },
+        {
+          "submission": 490,
+          "author": "cheneryang0616-bot",
+          "score": 88.33333333333333,
+          "code_url": "https://raw.githubusercontent.com/cheneryang0616-bot/dase7506-mp3/b2079d7b8e73846faceaf26753963269c53cffc0/artifacts/mp3/7506-mp3-t5-212-linux.zip?raw=1",
+          "checkpoint_url": null,
+          "artifact_issue": 490
+        },
+        {
+          "submission": 491,
+          "author": "Violet8211004",
+          "score": 79.58333333333333,
+          "code_url": "https://github.com/Violet8211004/7506-MP2.git",
+          "checkpoint_url": null,
+          "artifact_issue": 491
+        },
+        {
+          "submission": 492,
+          "author": "pyrofluxarch",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/pyrofluxarch/Dase7506_Assignment03/archive/0440a39ed589e599da1493bee7326eeda831b30c.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 492
+        },
+        {
+          "submission": 493,
+          "author": "miceputil",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/miceputil/DASE7506_MP3/raw/refs/heads/master/submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 493
+        },
+        {
+          "submission": 494,
+          "author": "pyrofluxarch",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/pyrofluxarch/Dase7506_Assignment03/archive/0440a39ed589e599da1493bee7326eeda831b30c.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 494
+        },
+        {
+          "submission": 495,
+          "author": "Deadline-s",
+          "score": 80.83333333333333,
+          "code_url": "https://github.com/Deadline-s/DASE7506_project3/archive/refs/tags/V1.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 495
+        },
+        {
+          "submission": 496,
+          "author": "echomisty",
+          "score": 80.83333333333333,
+          "code_url": "https://raw.githubusercontent.com/echomisty/DASE7506-MP3-Artifacts/684e08b240ba6a4146af964707c05f84e315f697/project3_source_export.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/echomisty/DASE7506-MP3-Artifacts/684e08b240ba6a4146af964707c05f84e315f697/project3_lora_adapter.zip",
+          "artifact_issue": 496
+        },
+        {
+          "submission": 497,
+          "author": "random5121",
+          "score": 80.83333333333333,
+          "code_url": "https://github.com/random5121/mini3/releases/download/submission/submission-v11.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 497
+        },
+        {
+          "submission": 498,
+          "author": "Jazmynthebest",
+          "score": 83.75,
+          "code_url": "https://github.com/Jazmynthebest/DASE7506-MP3-3036708725/blob/0e1e2276bb274d0e2887cdf7ba0054e3a561a47d/DASE7506_MP3.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 498
+        },
+        {
+          "submission": 499,
+          "author": "geoayzheng",
+          "score": 84.58333333333333,
+          "code_url": "https://github.com/geoayzheng/MP3_SQL-Repair-Agent/blob/main/submission.zip",
+          "checkpoint_url": "https://github.com/geoayzheng/MP3_SQL-Repair-Agent/blob/main/adapter.zip",
+          "artifact_issue": 499
+        },
+        {
+          "submission": 500,
+          "author": "ZYM666-web",
+          "score": 84.16666666666667,
+          "code_url": "https://github.com/ZYM666-web/dase7506-mp3/releases/download/v1.0/SQL-Repair-Agent-2167d28815d2.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 500
+        },
+        {
+          "submission": 501,
+          "author": "Yuc-hub",
+          "score": 79.16666666666667,
+          "code_url": "https://github.com/Yuc-hub/MP3-SQL-repair-agent/tree/main/source",
+          "checkpoint_url": "https://github.com/Yuc-hub/MP3-SQL-repair-agent/tree/main/adapter-check",
+          "artifact_issue": 501
+        },
+        {
+          "submission": 502,
+          "author": "W-YUBO",
+          "score": 77.08333333333333,
+          "code_url": "https://github.com/W-YUBO/dase7506-mp3-submission/releases/tag/v15-final",
+          "checkpoint_url": null,
+          "artifact_issue": 502
+        },
+        {
+          "submission": 503,
+          "author": "Bosco-lab",
+          "score": 88.33333333333333,
+          "code_url": "https://github.com/Bosco-lab/DASE7506_MP3_SQL_student_package/archive/refs/tags/v2.0.0.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 503
+        },
+        {
+          "submission": 504,
+          "author": "LrisMa",
+          "score": 82.08333333333333,
+          "code_url": "https://github.com/LrisMa/MP3-sql-submission/releases/download/final-197/submission-export-197.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 504
+        },
+        {
+          "submission": 505,
+          "author": "wasd-3215",
+          "score": 72.91666666666667,
+          "code_url": "https://github.com/wasd-3215/MP3/blob/main/release/mp3-sql-repair.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 505
+        },
+        {
+          "submission": 506,
+          "author": "Gu123456-gu",
+          "score": 77.91666666666667,
+          "code_url": "https://github.com/Gu123456-gu/dase7506-mp3/releases/download/v2-7792/dase7506-mp3-submission-7792.zip",
+          "checkpoint_url": "https://github.com/Gu123456-gu/dase7506-mp3/releases/download/v2-7792/dase7506-mp3-adapter.zip",
+          "artifact_issue": 506
+        },
+        {
+          "submission": 507,
+          "author": "zz0119",
+          "score": 80,
+          "code_url": "https://raw.githubusercontent.com/zz0119/DASE7506-MP3/fe1ed0b0ce937b47955fef2098248c7eacf377bf/MP3_SQL_Repair_Submission.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 507
+        },
+        {
+          "submission": 508,
+          "author": "Hongjiang-LIU",
+          "score": 82.91666666666667,
+          "code_url": "https://github.com/Hongjiang-LIU/DASE7506-MP3/releases/download/mp3-v308-199/mp3-submission-v308-199.zip",
+          "checkpoint_url": "https://github.com/Hongjiang-LIU/DASE7506-MP3/releases/download/mp3-v308-199/mp3-lora-adapter-epoch-1-199.zip",
+          "artifact_issue": 508
+        },
+        {
+          "submission": 509,
+          "author": "LRhS0006",
+          "score": 80.41666666666667,
+          "code_url": "https://raw.githubusercontent.com/LRhS0006/DASE7506_MP3/c97d056b9f9dfe2f43d0b4903a6bd595ec0724d3/MP3_E65_193_source.zip",
+          "checkpoint_url": "https://raw.githubusercontent.com/LRhS0006/DASE7506_MP3/c97d056b9f9dfe2f43d0b4903a6bd595ec0724d3/MP3_E16_adapter.zip",
+          "artifact_issue": 509
+        },
+        {
+          "submission": 510,
+          "author": "YUShinH",
+          "score": 80,
+          "code_url": "https://github.com/YUShinH/MP3-3036897306",
+          "checkpoint_url": null,
+          "artifact_issue": 510
+        },
+        {
+          "submission": 511,
+          "author": "didongtai",
+          "score": 85,
+          "code_url": "https://github.com/didongtai/DASE7506-MP3/releases/download/v1.0-final/DASE7506_MP3_source_final.zip",
+          "checkpoint_url": "https://github.com/didongtai/DASE7506-MP3/releases/download/v1.0-final/DASE7506_MP3_adapter_final.zip",
+          "artifact_issue": 511
+        },
+        {
+          "submission": 512,
+          "author": "AlexJiangQ",
+          "score": 73.33333333333333,
+          "code_url": "https://github.com/AlexJiangQ/DASE7506-MP3-3035952305/raw/03166f78ff0aac22444d3de3be321e07d81f9a2f/DASE7506_MP3_CPU_176.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 512
+        },
+        {
+          "submission": 513,
+          "author": "yutong021",
+          "score": 83.75,
+          "code_url": "https://github.com/yutong021/dase7506-mp3-sql-repair-agent/raw/3bc46868cb9872adad9d681dc5a3985af87434e9/mp3-sql-repair-agent.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 513
+        },
+        {
+          "submission": 514,
+          "author": "jiucaihehe",
+          "score": 75.41666666666667,
+          "code_url": "https://codeload.github.com/jiucaihehe/DASE7506-MP2/zip/0b3bd38ff18ee9e30149676309daffa09d03e968",
+          "checkpoint_url": null,
+          "artifact_issue": 514
+        },
+        {
+          "submission": 515,
+          "author": "jiucaihehe",
+          "score": 76.66666666666667,
+          "code_url": "https://codeload.github.com/jiucaihehe/DASE7506-MP2/zip/436db91bb3d7bd32701e6f8eaa27b6f57db9abcf",
+          "checkpoint_url": null,
+          "artifact_issue": 515
+        },
+        {
+          "submission": 516,
+          "author": "naming-is-painful",
+          "score": 75.83333333333333,
+          "code_url": "https://github.com/naming-is-painful/DASE7506-MP3/blob/main/submission.zip",
+          "checkpoint_url": "https://github.com/naming-is-painful/DASE7506-MP3/blob/main/adapter.zip",
+          "artifact_issue": 516
+        },
+        {
+          "submission": 517,
+          "author": "XFY666",
+          "score": 88.75,
+          "code_url": "https://raw.githubusercontent.com/XFY666/DASE7506-MP3/e79770f15d03ae163794662bbd083e98fb3f27c9/MP3.zip",
+          "checkpoint_url": null,
+          "artifact_issue": 517
+        }
+      ]
     }
   },
   "link_checks": {
