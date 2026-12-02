@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-12-01T17:05:41.626Z",
+  "generated_at": "2026-12-02T04:32:49.705Z",
   "submissions": [
     {
       "number": 1,
@@ -11159,8 +11159,8 @@
         "code": null,
         "checkpoint": null
       },
-      "review_request_total": 0,
-      "review_request_count": 0,
+      "review_request_total": 1,
+      "review_request_count": 1,
       "review_flag": false
     },
     {
@@ -14198,6 +14198,17 @@
       "evidence_url": null,
       "created_at": "2026-12-01T10:31:01Z",
       "status": "pending"
+    },
+    {
+      "number": 521,
+      "author": "haonanwu869-rgb",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/521",
+      "submission": 449,
+      "project": "mp3",
+      "reproduced_score": 91.66666666666667,
+      "evidence_url": "https://github.com/haonanwu869-rgb/dase7506-sql-repair/releases/tag/mp3-peer-review-449-20261202",
+      "created_at": "2026-12-02T04:32:30Z",
+      "status": "pending"
     }
   ],
   "adjustments": [],
@@ -14378,6 +14389,18 @@
       "evidence_url": null,
       "reproduced_score": 89.58333333333333,
       "created_at": "2026-12-01T10:31:01Z",
+      "status": "pending"
+    },
+    {
+      "number": 521,
+      "submission": 449,
+      "project": "mp3",
+      "author": "haonanwu869-rgb",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/521",
+      "reason": "I evaluated the released submission #449 with unchanged source, config, weights and official V3 evaluator: 220/240 (91.66666667%), versus reported 217/240. All 240 tasks and 720 cases were scored.\n\nAll 1,440 model completions matched the release; 237 final SQL strings matched. The +3 tasks are all in voter_1. Original traces and grading cases report \"not authorized to use function: CURRENT_TIMESTAMP\"; here, the initial checks succeed and all three cases pass. The difference begins in execution feedback, not model generation. This run uses SQLite 3.45.1; the author's linked SQLite version is unspecified, so the exact version-level cause remains unconfirmed. No retraining or tuning was performed.\n\nEnvironment: Ubuntu 24.04/WSL2, Python 3.12.3, AMD Ryzen 7 H 255 w/ Radeon 780M Graphics, CPU PyTorch 2.8.0, Transformers 4.53.2, exact submitted requirements. One official worker, two-CPU affinity, one library thread.\n\nCommands (from source_export, with provisioned model): python verify_release.py; export MP3_BASE_MODEL=/path/to/cosql-model; python reproduce.py --official /path/to/official --output /path/to/new-output --split test.\n\nPrediction/scoring: 5556.29/50.67 s; peak sampled prediction RSS 7.28 GiB; 3 process-tree threads plus one supervisor. Six completions/task, at most 169 output tokens and 8 charged calls. All measured live-model limits were satisfied. Source, model and official data identities were checked.\n\nFull outputs, discrepancy traces and review are retained. Training, validation and ablations were not rerun. Codex assisted execution, auditing and drafting.",
+      "evidence_url": "https://github.com/haonanwu869-rgb/dase7506-sql-repair/releases/tag/mp3-peer-review-449-20261202",
+      "reproduced_score": 91.66666666666667,
+      "created_at": "2026-12-02T04:32:30Z",
       "status": "pending"
     }
   ],
