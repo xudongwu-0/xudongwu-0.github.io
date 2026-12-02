@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-12-02T04:32:49.705Z",
+  "generated_at": "2026-12-02T14:00:45.579Z",
   "submissions": [
     {
       "number": 1,
@@ -11159,8 +11159,8 @@
         "code": null,
         "checkpoint": null
       },
-      "review_request_total": 1,
-      "review_request_count": 1,
+      "review_request_total": 2,
+      "review_request_count": 2,
       "review_flag": false
     },
     {
@@ -14209,6 +14209,17 @@
       "evidence_url": "https://github.com/haonanwu869-rgb/dase7506-sql-repair/releases/tag/mp3-peer-review-449-20261202",
       "created_at": "2026-12-02T04:32:30Z",
       "status": "pending"
+    },
+    {
+      "number": 522,
+      "author": "zwkcyy",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/522",
+      "submission": 449,
+      "project": "mp3",
+      "reproduced_score": 90.42,
+      "evidence_url": null,
+      "created_at": "2026-12-02T14:00:28Z",
+      "status": "pending"
     }
   ],
   "adjustments": [],
@@ -14401,6 +14412,18 @@
       "evidence_url": "https://github.com/haonanwu869-rgb/dase7506-sql-repair/releases/tag/mp3-peer-review-449-20261202",
       "reproduced_score": 91.66666666666667,
       "created_at": "2026-12-02T04:32:30Z",
+      "status": "pending"
+    },
+    {
+      "number": 522,
+      "submission": 449,
+      "project": "mp3",
+      "author": "zwkcyy",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/522",
+      "reason": "Target: submission #449 (Fanmili-5).\n\nI independently regenerated all 240 test predictions from the teacher-published immutable source export and ran the unchanged official scorer on all three instances per task. Reproduced result: 217/240 (90.41666667%). Mean charged tool calls: 5.3417. Prediction: 3102.44s; scoring: 49.09s; sampled peak prediction RSS: 7.285 GiB (20-ms process-tree sampling).\n\nCommand inside an offline/read-only Linux sandbox, from the unchanged source export:\nMP3_BASE_MODEL=/model /venv/bin/python reproduce.py --official /official --output /results/fresh-run --split test\n\nEnvironment: Ubuntu 24.04/WSL2, CPython 3.12.3, SQLite 3.54.0, torch 2.8.0+cpu, transformers 4.53.2, SQLGlot 27.29.0; other direct dependencies match requirements.txt. The original wrapper used one prediction worker, two-CPU affinity and one library thread. GPU and network access were disabled. Source/framework hashes were unchanged.\n\nThe method combines a frozen 783,096,832-parameter CoSQL T5 model, two three-beam generation passes with original/learned schema order, a small NumPy schema ranker, AST repairs and charged public-tool feedback. Fresh logs were checked against completion/token budgets.\n\nReproduction caveat: the README pins Python/dependencies but omits SQLite. Ubuntu's SQLite 3.45.1 rejects five old-trace observations; with SQLite 3.54.0 all 1,522 events replay exactly, and the official replay score is 217/240. Reference-free probes explain the column-scope/default-function-authorization differences. This version issue should be documented. Training history and ablations were not independently rerun. Evidence includes exact commands, full predictions/scores, model logs, resource measurements and hashes.",
+      "evidence_url": null,
+      "reproduced_score": 90.42,
+      "created_at": "2026-12-02T14:00:28Z",
       "status": "pending"
     }
   ],
