@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-12-05T11:07:30.488Z",
+  "generated_at": "2026-12-05T11:07:47.432Z",
   "submissions": [
     {
       "number": 1,
@@ -11747,8 +11747,8 @@
         "code": null,
         "checkpoint": null
       },
-      "review_request_total": 0,
-      "review_request_count": 0,
+      "review_request_total": 1,
+      "review_request_count": 1,
       "review_flag": false
     },
     {
@@ -14231,6 +14231,17 @@
       "evidence_url": null,
       "created_at": "2026-12-05T11:07:13Z",
       "status": "pending"
+    },
+    {
+      "number": 524,
+      "author": "Fanmili-5",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/524",
+      "submission": 464,
+      "project": "mp3",
+      "reproduced_score": 85,
+      "evidence_url": null,
+      "created_at": "2026-12-05T11:07:27Z",
+      "status": "pending"
     }
   ],
   "adjustments": [],
@@ -14447,6 +14458,18 @@
       "evidence_url": null,
       "reproduced_score": 87.5,
       "created_at": "2026-12-05T11:07:13Z",
+      "status": "pending"
+    },
+    {
+      "number": 524,
+      "submission": 464,
+      "project": "mp3",
+      "author": "Fanmili-5",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/524",
+      "reason": "Reproduced **204/240 (85.00%)** against the submitted **207/240 (86.25%)**. The official V3 scorer evaluated 240 fresh predictions on all three instances. Final SQL matched the submitted predictions on 237 tasks. On three `voter_1` tasks, SQLite 3.54.1 returned a `CURRENT_TIMESTAMP` authorization error on the first check, and the agent selected different final SQL.\n\nLinux x86-64, Python 3.12.15, SQLGlot 27.29.0, SQLite 3.54.1, four CPU cores and a 2 GiB address-space limit. The run used `python scripts/evaluate.py --split test --label test`.\n\nWith SQLite 3.37.2, fresh prediction reached the 180-second limit, and the archived predictions failed tool-observation replay.",
+      "evidence_url": null,
+      "reproduced_score": 85,
+      "created_at": "2026-12-05T11:07:27Z",
       "status": "pending"
     }
   ],
