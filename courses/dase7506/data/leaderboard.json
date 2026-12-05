@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-12-02T14:00:45.579Z",
+  "generated_at": "2026-12-05T11:07:30.488Z",
   "submissions": [
     {
       "number": 1,
@@ -10781,8 +10781,8 @@
         "code": null,
         "checkpoint": null
       },
-      "review_request_total": 0,
-      "review_request_count": 0,
+      "review_request_total": 1,
+      "review_request_count": 1,
       "review_flag": false
     },
     {
@@ -14220,6 +14220,17 @@
       "evidence_url": null,
       "created_at": "2026-12-02T14:00:28Z",
       "status": "pending"
+    },
+    {
+      "number": 523,
+      "author": "Fanmili-5",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/523",
+      "submission": 440,
+      "project": "mp3",
+      "reproduced_score": 87.5,
+      "evidence_url": null,
+      "created_at": "2026-12-05T11:07:13Z",
+      "status": "pending"
     }
   ],
   "adjustments": [],
@@ -14424,6 +14435,18 @@
       "evidence_url": null,
       "reproduced_score": 90.42,
       "created_at": "2026-12-02T14:00:28Z",
+      "status": "pending"
+    },
+    {
+      "number": 523,
+      "submission": 440,
+      "project": "mp3",
+      "author": "Fanmili-5",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/523",
+      "reason": "Reproduced **210/240 (87.50%)** on SQLite 3.37.2 using the official V3 tools. All 240 final SQL strings and all 720 grading outcomes matched the submitted results.\n\nLinux x86-64, Python 3.12.15, SQLGlot 27.29.0, four CPU cores, 2 GiB address-space limit. Commands run from the official package directory.\n\n```sh\nPYTHONPATH=../submission python -m mp3_sql.predict --split test --workers 4 --method ../submission/submission.py --checkpoint ../submission/config.json --output ../outputs/test.json\npython -m mp3_sql.score --split test --workers 4 --predictions ../outputs/test.json --output ../outputs/test-score.json\n```\n\nWith SQLite 3.54.1, the score was 207/240 and the final SQL was identical. Three `voter_1` tasks hit a `CURRENT_TIMESTAMP` authorization error.",
+      "evidence_url": null,
+      "reproduced_score": 87.5,
+      "created_at": "2026-12-05T11:07:13Z",
       "status": "pending"
     }
   ],
