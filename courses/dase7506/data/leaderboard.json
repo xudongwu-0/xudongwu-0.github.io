@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-12-06T05:43:58.644Z",
+  "generated_at": "2026-12-06T14:55:28.312Z",
   "submissions": [
     {
       "number": 1,
@@ -10151,8 +10151,8 @@
         "code": null,
         "checkpoint": null
       },
-      "review_request_total": 0,
-      "review_request_count": 0,
+      "review_request_total": 1,
+      "review_request_count": 1,
       "review_flag": false
     },
     {
@@ -14253,6 +14253,17 @@
       "evidence_url": null,
       "created_at": "2026-12-06T05:43:35Z",
       "status": "pending"
+    },
+    {
+      "number": 526,
+      "author": "qhYu172",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/526",
+      "submission": 425,
+      "project": "mp3",
+      "reproduced_score": 81.25,
+      "evidence_url": null,
+      "created_at": "2026-12-06T14:55:14Z",
+      "status": "pending"
     }
   ],
   "adjustments": [],
@@ -14493,6 +14504,18 @@
       "evidence_url": null,
       "reproduced_score": 91.67,
       "created_at": "2026-12-06T05:43:35Z",
+      "status": "pending"
+    },
+    {
+      "number": 526,
+      "submission": 425,
+      "project": "mp3",
+      "author": "qhYu172",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/526",
+      "reason": "- **Reviewer**: Yu Qinghao (3036843599)\n- **Target Submission**: #425 (Student ID: 3036707587)\n- **Result**: Exact reproduction — **195 / 240 (81.25%)**, `mean_tool_calls = 3.8167`, 0/240 per-question differences (pass/fail and tool counts match submitted `outputs/test-score.json` across all 3 instances/task).\n\n### Environment\n- OS: Windows (CPU, 4 workers) | Python 3.12.10 | `sqlglot==27.29.0`\n- Official package: unmodified `MP3_SQL_student_package` (`check_data` passed; all benchmark/manifest/scorer/executor SHA-256 hashes match)\n\n### Reproduction Commands\n```bash\nPYTHONUTF8=1 PYTHONPATH=\"$OFFICIAL\" python -m mp3_sql.check_data\nPYTHONUTF8=1 PYTHONPATH=\"$SOURCE:$OFFICIAL\" OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 MKL_NUM_THREADS=4 \\\n  python -m mp3_sql.predict --split test --workers 4 \\\n  --method \"$SOURCE/submission.py\" --checkpoint \"$SOURCE/config.json\" --output \"$OUT/test.json\"\nPYTHONUTF8=1 PYTHONPATH=\"$SOURCE:$OFFICIAL\" OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 MKL_NUM_THREADS=4 \\\n  python -m mp3_sql.score --split test --workers 4 \\\n  --predictions \"$OUT/test.json\" --output \"$OUT/test-score.json\"\n```\n- Runtime: predict `20.81s` + score `41.00s` = `62.45s` total wall time (within 180s CPU limit).\n\n### Code & Compliance Review\n- **Compliance**: Clean CPU-only deterministic controller (`submission.py`, `repairs.py`); no live LLM, no direct DB/fingerprint access, no hardcoded answers, no network calls, strict 8-call budget (checks exact original draft before `repair_hint`).\n- **Report**: Covers agent loop, memory/retrieval choices, controlled ablations, runtime cost, failure modes, prompt-injection safeguards, external assistance disclosure, and reproduction commands.\n- **Minor note**: In `submission.py`, `normalize_hidden_counts` and `trim_inert_joins` immediately `submit` on a cached match instead of updating `best` and continuing the refinement chain like other rules.",
+      "evidence_url": null,
+      "reproduced_score": 81.25,
+      "created_at": "2026-12-06T14:55:14Z",
       "status": "pending"
     }
   ],
