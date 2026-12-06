@@ -1,7 +1,7 @@
 {
   "schema": "dase7506/board-v1",
   "protocol": "7506-submissions-v1",
-  "generated_at": "2026-12-05T11:07:47.432Z",
+  "generated_at": "2026-12-06T05:43:58.644Z",
   "submissions": [
     {
       "number": 1,
@@ -11159,8 +11159,8 @@
         "code": null,
         "checkpoint": null
       },
-      "review_request_total": 2,
-      "review_request_count": 2,
+      "review_request_total": 3,
+      "review_request_count": 3,
       "review_flag": false
     },
     {
@@ -14242,6 +14242,17 @@
       "evidence_url": null,
       "created_at": "2026-12-05T11:07:27Z",
       "status": "pending"
+    },
+    {
+      "number": 525,
+      "author": "pyrofluxarch",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/525",
+      "submission": 449,
+      "project": "mp3",
+      "reproduced_score": 91.67,
+      "evidence_url": null,
+      "created_at": "2026-12-06T05:43:35Z",
+      "status": "pending"
     }
   ],
   "adjustments": [],
@@ -14470,6 +14481,18 @@
       "evidence_url": null,
       "reproduced_score": 85,
       "created_at": "2026-12-05T11:07:27Z",
+      "status": "pending"
+    },
+    {
+      "number": 525,
+      "submission": 449,
+      "project": "mp3",
+      "author": "pyrofluxarch",
+      "url": "https://github.com/xudongwu-0/xudongwu-0.github.io/issues/525",
+      "reason": "- Observed genuine raw SQL checks, cache hints, schema, budget-constrained value probing, model candidate checks, and the final commit loop.\n\n- The sampled runtime code did not reveal logic for looking up fixed answers by test task ID or directly reading an additional scoring database; the task ID hash was used for log naming. The SQLite in-memory library was used to compile candidates based on the public schema and was not used as a channel to access the scoring database. This check is not a formal security proof.\n\n- T5 weights were frozen, and the sorter was executed using exported NumPy assets; the training source record points to 480 training questions and training SQL. Model identity, training source, cost, failure cases, hint injection discussion, and external AI assistance claims have been provided. Training was not independently rerun, so a complete training history cannot be proven.\n\n- The report lists two sets of controlled ablation and their summary evidence; the ablation was not independently rerun, and the summary record was not used as a verified reproduction experiment.\n\n- The verifiable conclusion is the aforementioned independent full-scale Windows results. The performance measurements of 217/240 in the original Linux environment still require verification in a usable Linux environment; whether environment differences affect course grades is determined by the instructor.\n\n- Exceeding the budget for single-worker grading on the local machine is another explicit limitation; a higher numerical grade cannot be used to determine that the original commit has been fully reproduced, nor can a slower performance on the local machine be directly judged as a violation of the other party's Linux commit.",
+      "evidence_url": null,
+      "reproduced_score": 91.67,
+      "created_at": "2026-12-06T05:43:35Z",
       "status": "pending"
     }
   ],
