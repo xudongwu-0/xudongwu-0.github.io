@@ -2,7 +2,8 @@
 
 此文件夹用于存放可供下载的文件（PDF 等），目前包含：
 
-- `CV.pdf` — 完整的个人简历 PDF
+- `CV.pdf` — 英文简历 PDF
+- `CV-zh.pdf` — 中文简历 PDF
 - `Transcript for Dalian University of Technology.pdf` — 大连理工大学成绩单
 - `Transcript for University of Edinburgh.pdf` — 爱丁堡大学成绩单
 - `math and coding background.pdf` — 数学与编程背景说明
@@ -41,6 +42,7 @@ xudongwu-0.github.io/
 │   └── Transcript.png   # 成绩单截图
 └── files/               # 可下载文件（本文件夹）
     ├── CV.pdf
+    ├── CV-zh.pdf
     └── ...
 ```
 
@@ -52,7 +54,8 @@ xudongwu-0.github.io/
 |---------|---------|------------|
 | **个人头像** | `images/wuxudong.jpg` | `_config.yml` → `author.photo`，以及 `index.html` 的 hero 区域 |
 | **学校 logo** | `images/HKU.jpg`、`images/edinburgh.png`、`images/DUT.jpg` 等 | `cv.html` 教育经历时间线，`index.html` affiliations 区域 |
-| **CV PDF 文件** | `files/CV.pdf` | `index.html` 首页下载按钮，`cv.html` 页面顶部下载链接 |
+| **英文 CV PDF 文件** | `files/CV.pdf` | `_includes/author.html` 侧边栏，`cv.html` 页面顶部下载链接 |
+| **中文简历 PDF 文件** | `files/CV-zh.pdf` | `_includes/author.html` 侧边栏，`cv.html` 页面顶部下载链接 |
 | **网站 favicon** | `images/wuxudong.ico` | `_layouts/default.html` |
 
 ---
@@ -61,7 +64,7 @@ xudongwu-0.github.io/
 
 ### 1. 更新 CV PDF 文件
 
-将新的 CV PDF 文件替换到 `files/CV.pdf`（保持文件名不变），首页和 CV 页面的下载链接会自动指向新文件。
+将新的英文简历替换到 `files/CV.pdf`，中文简历替换到 `files/CV-zh.pdf`（保持文件名不变），侧边栏和 CV 页面的下载链接会自动指向新文件。
 
 ### 2. 修改 CV 页面上显示的内容
 

@@ -51,7 +51,9 @@ bundle exec jekyll serve
 ### 1. 更新 CV
 
 **更新 PDF 文件：**
-- 将新的 CV PDF 文件命名为 `CV.pdf`，替换 `files/CV.pdf`
+- 英文版：将新的 CV PDF 文件命名为 `CV.pdf`，替换 `files/CV.pdf`
+- 中文版：将新的中文简历命名为 `CV-zh.pdf`，替换 `files/CV-zh.pdf`
+- 侧边栏和 CV 页面均提供英文 CV 与中文简历的下载入口，更新时保持上述文件名不变。
 
 **更新页面内容：**
 - 编辑 `cv.html`，页面按以下板块组织：
