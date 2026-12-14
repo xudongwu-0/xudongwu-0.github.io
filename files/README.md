@@ -16,7 +16,7 @@
 xudongwu-0.github.io/
 ├── _config.yml          # 站点全局配置（姓名、邮箱、头像路径等）
 ├── index.html           # 首页（个人简介、联系方式、新闻、研究兴趣）
-├── cv.html              # CV 页面（教育经历、学术背景、荣誉奖项）
+├── cv.html              # CV 页面（研究经历、学术背景、荣誉奖项）
 ├── research.html        # 研究/论文页面
 ├── projects.html        # 项目展示页面
 ├── blog.html            # 博客列表页
@@ -53,7 +53,7 @@ xudongwu-0.github.io/
 | 文件类型 | 存放路径 | 在哪里被引用 |
 |---------|---------|------------|
 | **个人头像** | `images/wuxudong.jpg` | `_config.yml` → `author.photo`，以及 `index.html` 的 hero 区域 |
-| **学校 logo** | `images/HKU.jpg`、`images/edinburgh.png`、`images/DUT.jpg` 等 | `cv.html` 教育经历时间线，`index.html` affiliations 区域 |
+| **学校 logo** | `images/HKU.jpg`、`images/edinburgh.png`、`images/DUT.jpg` 等 | `cv.html` 和 `research.html` 的研究经历时间线 |
 | **英文 CV PDF 文件** | `files/CV.pdf` | `_includes/author.html` 侧边栏，`cv.html` 页面顶部下载链接 |
 | **中文简历 PDF 文件** | `files/CV-zh.pdf` | `_includes/author.html` 侧边栏，`cv.html` 页面顶部下载链接 |
 | **网站 favicon** | `images/wuxudong.ico` | `_layouts/default.html` |
@@ -66,11 +66,15 @@ xudongwu-0.github.io/
 
 将新的英文简历替换到 `files/CV.pdf`，中文简历替换到 `files/CV-zh.pdf`（保持文件名不变），侧边栏和 CV 页面的下载链接会自动指向新文件。
 
+两版独立维护：英文版本科仅展示爱丁堡大学，中文版本科仅展示大连理工大学；两版均保留香港大学博士经历。
+
 ### 2. 修改 CV 页面上显示的内容
 
 编辑 `cv.html`，该文件分为以下几个区域：
 
-#### 教育经历 (Education)
+首页和 CV 网页不展示 Education 板块；教育经历仅在对应语言的 PDF 中维护。
+
+#### 研究经历 (Research Experience)
 每条教育经历是一个 `timeline-item`，结构如下：
 ```html
 <div class="timeline-item">

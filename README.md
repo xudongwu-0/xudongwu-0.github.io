@@ -54,10 +54,11 @@ bundle exec jekyll serve
 - 英文版：将新的 CV PDF 文件命名为 `CV.pdf`，替换 `files/CV.pdf`
 - 中文版：将新的中文简历命名为 `CV-zh.pdf`，替换 `files/CV-zh.pdf`
 - 侧边栏和 CV 页面均提供英文 CV 与中文简历的下载入口，更新时保持上述文件名不变。
+- 两种语言的简历分别维护：英文版本科仅展示爱丁堡大学，中文版本科仅展示大连理工大学；两版均保留香港大学博士经历。
+- 首页和 CV 网页不展示 Education 板块，教育经历仅在对应语言的 PDF 中维护。
 
 **更新页面内容：**
 - 编辑 `cv.html`，页面按以下板块组织：
-  - **Education**：教育经历（时间线格式）
   - **Academic Background**：学术背景 / 课程
   - **Skills**：技能标签
   - **Awards**：获奖经历
