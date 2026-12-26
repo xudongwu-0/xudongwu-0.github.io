@@ -5,3 +5,9 @@ node_modules/
 *.pem.private
 *.private.csv
 __pycache__/
+
+# Retired course: keep the instructor's local copy out of public deployments.
+/courses/dase7506/
+/scripts/dase7506/
+/.github/workflows/dase7506-*.yml
+/.github/ISSUE_TEMPLATE/config.yml

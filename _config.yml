@@ -40,3 +40,4 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - scripts
+  - courses/dase7506
